@@ -1,0 +1,1017 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nguyen Vinh Bao portfolio</title>
+<meta name="description" content="Portfolio of Nguyen Vinh Bao, Grade 12 at Vinschool The Harmony, applying to VinUniversity's BBA with a Finance concentration. Project President of Christmas of Giving 2026 (VND 75 million, 5 hospitals), two internships at BIDV Private Banking, solar power for a mountain school, and research on financial advice and saving.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&family=Be+Vietnam+Pro:wght@400;500;600;700&family=Chakra+Petch:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#0E1222;--navy:#1C2B6B;--red:#0E1222;--y:#FFC21A;--yd:#E59A00;--gold:#E2A925;--teal:#19B6C9;
+  --paper:#FFFFFF;--tint:#F5F6F9;--line:#E2E5EC;--soft:#596074;
+  --disp:'Archivo',system-ui,sans-serif;--body:'Inter',system-ui,sans-serif;--mono:'JetBrains Mono',ui-monospace,monospace;--jp:'Zen Kaku Gothic New',sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 17px/1.6 var(--body);-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:var(--navy)}
+h1,h2,h3{font-family:var(--disp);font-stretch:100%;line-height:1.08;margin:0;letter-spacing:-.01em}
+p{margin:0 0 .8em}
+.wrap{max-width:1200px;margin:0 auto;padding:0 24px}
+.mono{font:700 12px/1.3 var(--mono);letter-spacing:.08em;text-transform:uppercase}
+.jp{font-family:var(--jp);font-weight:700;letter-spacing:.08em}
+.skip{position:absolute;left:-999px}.skip:focus{left:12px;top:12px;background:#fff;padding:8px;z-index:99}
+
+/* top bar */
+.top{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;gap:20px;height:60px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink)}
+.brand b{font:800 15px/1 var(--disp);font-stretch:110%;letter-spacing:.02em;text-transform:uppercase}
+.brand .tag{background:var(--ink);color:#fff;padding:4px 6px;clip-path:polygon(0 0,calc(100% - 6px) 0,100% 6px,100% 100%,0 100%)}
+.top nav{margin-left:auto;display:flex;gap:22px}
+.top nav a{text-decoration:none;color:var(--ink);font-weight:500;font-size:15px}
+.top nav a:hover{color:var(--red)}
+.btn{display:inline-flex;align-items:center;gap:8px;font:700 15px/1 var(--body);text-decoration:none;padding:13px 18px;border:2px solid var(--ink);color:var(--ink);background:#fff;clip-path:polygon(0 0,calc(100% - 10px) 0,100% 10px,100% 100%,0 100%);cursor:pointer}
+.btn.fill{background:var(--ink);color:#fff}
+.btn:hover{background:var(--y);border-color:var(--ink);color:var(--ink)}
+.top .btn{padding:9px 14px;font-size:14px}
+
+/* hero */
+.hero{padding:56px 0 40px;background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);background-size:40px 40px;background-position:-1px -1px;position:relative}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(255,255,255,.55),#fff 92%);pointer-events:none}
+.hero .wrap{position:relative;z-index:1;display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:center}
+.kicker{display:flex;align-items:center;gap:10px;color:var(--red)}
+.kicker::before{content:"";width:28px;height:6px;background:var(--y)}
+.hero h1{font-size:clamp(48px,7.4vw,104px);font-weight:900;font-stretch:112%;text-transform:uppercase;margin:16px 0 18px;line-height:.92;letter-spacing:-.02em}
+.hero h1 span{display:block}
+.msg{font:700 clamp(21px,2.2vw,27px)/1.3 var(--disp);color:var(--navy);margin:0 0 12px;max-width:560px}
+.sub{color:var(--soft);font-size:16px;max-width:560px}
+.figs{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:0;margin:26px 0 28px;border-top:2px solid var(--ink)}
+.fig{padding:14px 14px 0 0}
+.fig b{display:inline-block;white-space:nowrap;background:linear-gradient(transparent 60%,var(--y) 60%);padding:0 2px;font:900 clamp(28px,3vw,38px)/1 var(--disp);color:var(--red);font-stretch:105%}
+.fig .bar{height:3px;background:var(--line);margin:10px 0 8px;position:relative;overflow:hidden}
+.fig .bar i{position:absolute;inset:0 auto 0 0;width:0;background:var(--ink);transition:width 1.2s cubic-bezier(.2,.7,.2,1)}
+.fig.seen .bar i{width:var(--w)}
+.fig span{font-size:13.5px;color:var(--soft);line-height:1.35;display:block}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+
+.frame{position:relative;padding:10px}
+.frame::before,.frame::after,.frame>.br::before,.frame>.br::after{content:"";position:absolute;width:26px;height:26px;border:3px solid var(--ink)}
+.frame::before{top:0;left:0;border-right:0;border-bottom:0}
+.frame::after{top:0;right:0;border-left:0;border-bottom:0}
+.frame>.br::before{bottom:0;left:0;border-right:0;border-top:0}
+.frame>.br::after{bottom:0;right:0;border-left:0;border-top:0}
+.hero .photo{position:relative}
+.hero .photo img{aspect-ratio:5/4;object-fit:cover;object-position:50% 30%;width:100%;height:auto}
+.me{position:absolute;left:36%;top:14%;transform:translate(-50%,-100%);display:flex;flex-direction:column;align-items:center;pointer-events:none}
+.me b{background:var(--y);color:var(--ink);border:2px solid var(--ink);font:700 12px/1 var(--mono);letter-spacing:.08em;padding:6px 8px;white-space:nowrap}
+.me i{width:3px;height:18px;background:var(--ink)}
+.cap{display:flex;justify-content:space-between;gap:12px;margin-top:8px;color:var(--soft);font-size:13px}
+.cap .mono{font-size:11px;color:var(--ink)}
+
+/* guide strip */
+.guide{border:2px solid var(--ink);margin:8px 0 0;display:grid;grid-template-columns:260px 1fr;background:#fff}
+.guide .gh{background:var(--ink);color:#fff;padding:22px;display:flex;flex-direction:column;justify-content:space-between;gap:16px}
+.guide .gh .jp{display:block;font-size:16px;line-height:1.2;margin-top:8px;color:#C9D0DC}
+.guide .gh h2{font-size:32px;font-weight:900;font-stretch:110%;text-transform:uppercase;line-height:1}
+.guide .gh .ghw{color:var(--y)}
+.guide .gb{padding:22px 24px}
+.guide .gb p{max-width:720px;margin-bottom:16px}
+.chips{display:grid;grid-template-columns:repeat(5,1fr);gap:10px}
+.chip{display:block;text-decoration:none;color:var(--ink);border:1.5px solid var(--ink);padding:10px 12px;position:relative;transition:background .2s}
+.chip:hover{background:#FFF6D6}
+.chip .n{font:900 22px/1 var(--disp);color:var(--ink);background:var(--y);padding:2px 6px;display:inline-block}
+.chip .p{display:block;font:700 11px/1.3 var(--mono);letter-spacing:.06em;text-transform:uppercase;margin:6px 0 2px}
+.chip .t{display:block;font-size:13.5px;line-height:1.3;color:var(--soft)}
+
+/* sections */
+.sec{padding:72px 0}
+.label{display:flex;align-items:center;gap:12px;margin-bottom:10px}
+.label .code{color:#9AA3B5}
+.sec h2.big{font-size:clamp(32px,4vw,48px);font-weight:800;font-stretch:108%;margin-bottom:26px}
+.glance{display:grid;grid-template-columns:repeat(5,1fr);gap:12px}
+.gcard{border:1px solid var(--line);border-left:5px solid var(--y);padding:16px 16px 14px;background:#fff;clip-path:polygon(0 0,calc(100% - 16px) 0,100% 16px,100% 100%,0 100%);position:relative}
+.gcard::after{content:"";position:absolute;right:0;top:0;width:22.6px;height:1px;background:var(--line);transform-origin:right top;transform:rotate(-45deg) translateX(0)}
+.gcard h3{font-size:17px;font-weight:800;margin:6px 0 8px}
+.gcard p{font-size:14.5px;line-height:1.5;margin:0;color:#2a3042}
+.gcard p b{font-weight:800;color:var(--ink);background:linear-gradient(transparent 60%,var(--y) 60%);padding:0 2px;white-space:nowrap}
+.gcard .mono{color:#9AA3B5;font-size:10.5px}
+.gcard p b.w{white-space:normal}
+.gcard .gi{display:flex;justify-content:center;align-items:flex-start;margin-bottom:12px;position:relative}
+.gcard .gi .mono{position:absolute;right:0;top:0}
+.gcard .ic{width:44px;height:44px;background:var(--y);border:2px solid var(--ink);display:grid;place-items:center;flex:none}
+.gcard .ic svg{width:24px;height:24px;fill:none;stroke:var(--ink);stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+
+/* build */
+.build{border-top:2px solid var(--ink);background:linear-gradient(90deg,var(--tint) 0,var(--tint) 38%,#fff 38%)}
+.build .wrap{display:grid;grid-template-columns:38% 62%;gap:0;padding:0 24px}
+.stage{position:sticky;top:60px;height:calc(100vh - 60px);display:flex;flex-direction:column;justify-content:center;padding:24px 32px 24px 0}
+.stage .hd{display:flex;justify-content:space-between;align-items:baseline;border-bottom:1.5px solid var(--ink);padding-bottom:8px}
+.stage .hd b{font:900 20px/1 var(--disp);font-stretch:115%}
+.stage .hd .jp{font-size:13px;color:var(--soft)}
+.robot{position:relative;flex:1;min-height:0;display:flex;align-items:center;justify-content:center;padding:14px 0;background-image:radial-gradient(#cdd3df 1px,transparent 1px);background-size:16px 16px}
+.robot svg{height:100%;max-height:480px;width:auto;max-width:100%}
+.callout{position:absolute;left:0;top:14px;background:var(--ink);color:#fff;padding:7px 10px;font:700 11.5px/1.2 var(--mono);letter-spacing:.06em;text-transform:uppercase;opacity:0;transform:translateY(6px);transition:.35s}
+.callout.show{opacity:1;transform:none}
+.callout em{font-style:normal;color:var(--y)}
+.plist{list-style:none;margin:0;padding:10px 0 0;border-top:1.5px solid var(--ink);display:grid;gap:2px}
+.plist li a{display:grid;grid-template-columns:22px 1fr auto;gap:10px;align-items:center;text-decoration:none;color:var(--soft);font-size:14px;padding:4px 0}
+.plist .box{width:16px;height:16px;border:1.5px solid #9AA3B5;display:grid;place-items:center;font-size:11px;color:#fff}
+.plist .pn{font:700 11px/1 var(--mono);letter-spacing:.06em}
+.plist li.on a{color:var(--ink)}
+.plist li.on .box{background:var(--ink);border-color:var(--ink)}
+.plist li.on .box::after{content:"✓"}
+.plist li.cur a{font-weight:600}
+.plist li.cur .pn{background:var(--y);padding:2px 4px}
+.count{font:700 12px/1 var(--mono);letter-spacing:.06em;margin-top:10px;display:flex;justify-content:space-between}
+.segs{display:flex;gap:4px;margin-top:8px}.segs i{flex:1;height:6px;background:#D5DAE4;transition:background .3s}.segs i.on{background:var(--y)}
+
+.vb09 .part{opacity:0;transform:translate(var(--dx),var(--dy));transition:opacity .45s ease,transform .7s cubic-bezier(.2,.8,.2,1.15)}
+.vb09 .part.on{opacity:1;transform:none}
+.vb09 .ghost g{transition:opacity .4s}
+.vb09.done .visor,.vb09.done .core{animation:glow 1.6s ease 1}
+@keyframes glow{0%{filter:none}40%{filter:drop-shadow(0 0 6px #19B6C9) brightness(1.4)}100%{filter:none}}
+
+.steps{padding:0 0 40px 48px;min-width:0}
+.build .wrap>*,.cols>*{min-width:0}
+.step{padding:72px 0 64px;border-bottom:1px solid var(--line)}
+.step:last-child{border-bottom:0}
+.sh{display:grid;grid-template-columns:auto 1fr;gap:18px;align-items:start;margin-bottom:22px}
+.num{width:64px;height:64px;border-radius:50%;background:var(--y);color:var(--ink);border:3px solid var(--ink);display:grid;place-items:center;font:900 28px/1 var(--disp);font-stretch:110%}
+.sh .mono{color:var(--ink);display:flex;gap:10px;flex-wrap:wrap}
+.sh.xm{grid-template-columns:auto 1fr auto}
+.xmas{display:flex;flex-direction:column;align-items:center;gap:4px;background:#fff;border:2px solid var(--ink);box-shadow:4px 4px 0 var(--y);padding:8px 10px 7px;transform:rotate(-7deg);margin-top:4px}
+.xmas svg{width:56px;height:56px;fill:none;stroke:var(--ink);stroke-width:2.2;stroke-linejoin:round;stroke-linecap:round}
+.xmas .mono{font-size:10.5px;letter-spacing:.06em;display:block}
+.xmas .jp{font-size:10px;color:var(--soft)}
+@media (max-width:520px){.sh.xm{grid-template-columns:1fr}.xmas{position:absolute;right:0;top:0;padding:6px 8px 5px}.xmas svg{width:40px;height:40px}.sh.xm{position:relative}}
+.sh .mono .jp{color:var(--soft);font-size:12px;letter-spacing:.1em}
+.sh h2{font-size:clamp(28px,3.2vw,40px);font-weight:800;font-stretch:106%;margin:8px 0 6px}
+.meta{color:var(--soft);font-size:14.5px}
+.lead{font-size:19px;line-height:1.55;margin-bottom:22px;max-width:680px}
+.kf{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:0;border-top:2px solid var(--ink);border-bottom:1px solid var(--line);margin-bottom:26px}
+.kf div{padding:14px 12px 14px 0}
+.kf b{display:inline-block;white-space:nowrap;background:linear-gradient(transparent 60%,var(--y) 60%);padding:0 2px;font:900 clamp(32px,3.6vw,42px)/1 var(--disp);color:var(--red);font-stretch:104%}
+.kf span{display:block;font-size:13.5px;color:var(--soft);margin-top:6px;line-height:1.35}
+.kf .ki{width:38px;height:38px;margin:0 0 10px;background:var(--y);border:2px solid var(--ink);display:grid;place-items:center}
+.kf .ki svg{width:22px;height:22px;fill:none;stroke:var(--ink);stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.kf .ki.jpf{background:#fff}
+.kf b small{font-size:.48em;font-weight:800;margin-right:4px;vertical-align:.45em}
+.kf .ki.jpf svg{width:26px;height:26px}
+.kf .ki .sun{fill:#BC002D;stroke:none}
+.media{margin:0 0 28px}
+.media img,.media video{width:100%;object-fit:cover}
+.mosaic{display:grid;grid-template-columns:2fr 1fr;grid-template-rows:1fr 1fr;gap:8px;height:360px}
+.mosaic>*:first-child{grid-row:1/3}
+.mosaic img{height:100%;width:100%;object-fit:cover}
+.strip{display:flex;gap:8px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:6px;scrollbar-width:thin}
+.strip figure{margin:0;flex:0 0 auto;scroll-snap-align:start;width:210px}
+.strip img,.strip video{height:150px;width:210px;object-fit:cover}
+.strip figcaption{font-size:12.5px;color:var(--soft);line-height:1.35;margin-top:6px}
+.pbtn{all:unset;cursor:zoom-in;display:block}
+.pbtn:focus-visible{outline:3px solid var(--red)}
+.slot{position:relative;background:repeating-linear-gradient(-45deg,#F5F6F9 0 10px,#EEF0F4 10px 20px);border:1.5px dashed #AEB8CE;min-height:150px;display:grid;place-items:center;margin:0}
+.slot img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.slot.empty img{display:none}
+.slot .ph{font:700 11px/1.4 var(--mono);letter-spacing:.06em;text-transform:uppercase;color:#7C869C;text-align:center;padding:10px}
+.slots{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+.slots .slot{aspect-ratio:1}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:28px 36px}
+.blk h3{font:700 12px/1.3 var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--ink);padding-bottom:8px;border-bottom:1.5px solid var(--ink);margin-bottom:12px;display:flex;justify-content:space-between}
+.blk h3 small{color:#9AA3B5;font-size:10.5px}
+.blk p,.blk li{font-size:16px}
+.full{grid-column:1/-1}
+.acts{list-style:none;padding:0;margin:0;counter-reset:a}
+.acts li{position:relative;padding:0 0 12px 34px;counter-increment:a}
+.acts li::before{content:counter(a);position:absolute;left:0;top:1px;width:22px;height:22px;border:2px solid var(--ink);background:var(--y);display:grid;place-items:center;font:700 11px/1 var(--mono)}
+.acts b{font-weight:800;background:linear-gradient(transparent 60%,var(--y) 60%);padding:0 2px}
+.acts strong{font-weight:700;color:var(--navy)}
+.pt{display:inline-flex;align-items:center;gap:10px}
+.bang{width:30px;height:30px;flex:none;background:#fff;border:2px solid var(--ink);box-shadow:3px 3px 0 var(--ink);display:grid;place-items:center;transform:rotate(-6deg);margin:-6px 0 -2px}
+.bang svg{width:20px;height:20px}
+.res{list-style:none;padding:0;margin:0}
+.res li{padding:0 0 10px 22px;position:relative}
+.res li::before{content:"";position:absolute;left:0;top:8px;width:11px;height:11px;background:var(--y);outline:1.5px solid var(--ink);clip-path:polygon(0 0,100% 50%,0 100%)}
+.learn{background:var(--ink);color:#fff;padding:22px 24px;clip-path:polygon(0 0,calc(100% - 18px) 0,100% 18px,100% 100%,0 100%)}
+.learn .mono{color:var(--y);margin-bottom:8px;display:block}
+.learn p{font-size:17px;margin:0}
+.learn p b{color:var(--y);font-weight:700}
+.learn{display:grid;grid-template-columns:1fr auto;column-gap:18px;align-items:center}
+.learn>.mono{grid-column:1;grid-row:1;margin:0}
+.learn>p{grid-column:1/-1;grid-row:2;margin-top:10px}
+.lbot{grid-column:2;grid-row:1;width:112px;height:112px;border-radius:50%;background:var(--y);border:3px solid #fff;display:grid;place-items:center;padding:6px;animation:float 3.2s ease-in-out infinite alternate}
+.lbot svg{width:100%;height:100%}
+@media (min-width:861px){.learn.full>.mono{align-self:end}.learn.full>p{grid-column:1;align-self:start}.learn.full .lbot{grid-row:1/3;width:156px;height:156px}}
+@media (max-width:520px){.lbot{width:92px;height:92px;padding:6px}}
+.learn>.mono{font-size:13px}
+.learn p{font-size:17.5px;line-height:1.55}
+.learn p .lt{display:block;font:800 clamp(21px,2.3vw,27px)/1.25 var(--disp);color:var(--y);margin:0 0 10px}
+.next{font-size:15px;color:var(--soft);margin-top:14px}
+.next b{color:var(--ink)}
+.todo{background:#EEF1F6;border-bottom:2px dashed #7C869C;padding:0 4px;font:600 .92em var(--mono);color:#4A5368;white-space:nowrap}
+.ev{display:grid;grid-template-columns:repeat(auto-fill,minmax(120px,1fr));gap:10px;margin-top:6px}
+.ev button{all:unset;cursor:zoom-in;display:block}
+.ev img{aspect-ratio:3/4;object-fit:cover;object-position:top;width:100%;border:1px solid var(--line);background:#fff}
+.ev span{display:block;font-size:12.5px;color:var(--soft);line-height:1.35;margin-top:6px}
+.ev button:hover img{border-color:var(--ink)}
+.calc{border:1.5px solid var(--ink);font-family:var(--mono);font-size:14px}
+.calc div{display:grid;grid-template-columns:1fr auto;padding:9px 14px;border-bottom:1px solid var(--line);gap:12px}
+.calc div:last-child{border-bottom:0;background:var(--tint);font-weight:700}
+.calc div:last-child{background:var(--y)}
+.ledger{border:1.5px solid var(--ink);margin:10px 0 0}
+.ledger div{display:grid;grid-template-columns:112px 1fr;gap:10px;padding:8px 12px;border-bottom:1px solid var(--line);align-items:baseline}
+.ledger div:last-child{border-bottom:0}
+.ledger dt{font:700 10.5px/1.3 var(--mono);letter-spacing:.05em;text-transform:uppercase;color:var(--ink)}
+.ledger dd{margin:0;font-size:14px;line-height:1.35;color:var(--soft)}
+.ledger+.calc{margin-top:10px}
+.lnote{font-size:13.5px;color:var(--soft);margin:8px 0 0;line-height:1.4}
+.cols6{display:grid;grid-template-columns:repeat(6,1fr);gap:4px;margin-top:10px}
+.cols6 span{background:var(--tint);border:1px solid var(--line);font:700 10.5px/1.25 var(--mono);text-transform:uppercase;padding:8px 6px;letter-spacing:.03em;text-align:center}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.two>div{border:1px solid var(--line);border-top:5px solid var(--y);padding:16px}
+.two h4{margin:0 0 8px;font:800 16px/1.2 var(--disp)}
+.two ul{margin:0;padding-left:18px}.two li{font-size:15px;margin-bottom:6px}
+.org .topbox{background:var(--ink);color:#fff;padding:12px 14px;font:800 16px/1.3 var(--disp);text-align:center;box-shadow:4px 4px 0 var(--y)}
+.org .depts{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:14px}
+.org .depts>div{border:1.5px solid var(--ink);background:var(--tint);padding:0 8px 4px}
+.org .depts h4{margin:0 -8px 8px;padding:9px 10px;background:var(--y);border-bottom:1.5px solid var(--ink);font:700 11px/1.3 var(--mono);text-transform:uppercase;letter-spacing:.05em;display:flex;justify-content:space-between;gap:8px}
+.org .depts h4 span{background:var(--ink);color:#fff;padding:1px 6px}
+.role{all:unset;display:block;box-sizing:border-box;width:100%;cursor:pointer;border:1.5px solid #C9D0DC;background:#fff;font-weight:500;padding:8px 10px;font-size:14px;margin-bottom:6px;line-height:1.3}
+.role:hover{border-color:var(--ink);background:#FFF6D6}
+.role[aria-pressed=true]{border-color:var(--ink);background:var(--ink);color:#fff;box-shadow:inset 5px 0 0 var(--y)}
+.note{margin-top:12px;background:var(--ink);color:#fff;padding:14px 16px;font-size:15px;min-height:48px;box-shadow:4px 4px 0 var(--y)}
+.note b{color:var(--y)}
+.model{display:grid;grid-template-columns:1fr 60px 1fr;align-items:center;gap:0}
+.model .ins{display:grid;gap:8px}
+.model{border:1.5px solid var(--ink);border-top:0;padding:16px;background-color:var(--tint);background-image:radial-gradient(#cdd3df 1px,transparent 1px);background-size:16px 16px}
+.mth{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;background:var(--ink);color:#fff;padding:9px 14px;font:700 11px/1.3 var(--mono);letter-spacing:.06em;text-transform:uppercase}
+.mth span:last-child{color:var(--y)}
+.model .box{border:1.5px solid var(--ink);padding:10px 12px;font-weight:700;font-size:15px;background:#fff;box-shadow:3px 3px 0 var(--y)}
+.model .mk{display:inline-block;font:700 10px/1 var(--mono);letter-spacing:.06em;text-transform:uppercase;background:var(--y);border:1.5px solid var(--ink);padding:3px 5px;margin:0 8px 6px 0;color:var(--ink)}
+.model .box em,.model .out em{display:block;font:700 10.5px/1.3 var(--mono);font-style:normal;letter-spacing:.05em;text-transform:uppercase;margin-top:6px;color:var(--ink)}
+.model .box small{display:block;font-weight:400;color:var(--soft);font-size:12.5px}
+.model .out{border:2px solid var(--ink);background:var(--ink);padding:18px 14px;font:800 20px/1.2 var(--disp);text-align:center;color:#fff;box-shadow:5px 5px 0 var(--y)}
+.model .out small{display:block;font:400 12.5px/1.35 var(--body);color:#C9D0DC;margin-top:6px}
+.model .out em{color:var(--y)}
+.model svg{width:60px;height:100%}
+.ctrl{border-top:1.5px dashed #9AA3B5;margin-top:12px;padding-top:10px;font-size:13.5px;color:var(--soft);display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.ctrl b{font:700 11px/1 var(--mono);letter-spacing:.06em;text-transform:uppercase;color:var(--ink);margin-right:4px}
+.ctrl span{border:1.5px solid var(--ink);background:#fff;padding:3px 8px;font-size:13px;color:var(--ink)}
+
+/* complete */
+.complete{background:var(--ink);color:#fff;padding:28px 0}
+.complete .wrap{display:flex;align-items:center;gap:18px;flex-wrap:wrap}
+.complete b{font:900 22px/1.1 var(--disp);font-stretch:115%;text-transform:uppercase}
+.complete .mono{color:var(--y)}
+
+/* journey */
+.tl{display:grid;grid-template-columns:repeat(4,1fr);gap:0;border-top:2px solid var(--ink)}
+.tl li{list-style:none;padding:16px 18px 18px 0;border-bottom:1px solid var(--line);position:relative}
+.tl li::before{content:"";position:absolute;top:-7px;left:0;width:12px;height:12px;border-radius:50%;background:var(--ink)}
+.tl li.nx::before{background:var(--y);border:2.5px solid var(--ink)}
+.tl time{font:700 12px/1 var(--mono);letter-spacing:.06em;text-transform:uppercase;color:var(--ink);display:block;margin:6px 0 6px}
+.tl p{font-size:15px;margin:0;line-height:1.45}
+.tl ol{display:contents}
+.tl button.th{all:unset;cursor:zoom-in}
+.tl li .th{display:block;box-sizing:border-box;width:100%;aspect-ratio:16/10;margin:10px 0 8px;border:1.5px solid var(--ink);background:#fff;overflow:hidden;position:relative;transition:box-shadow .2s}
+.tl li .th img{width:100%;height:100%;object-fit:cover;object-position:top}
+.tl li button.th:hover,.tl li button.th:focus-visible{box-shadow:4px 4px 0 var(--y)}
+.tl li .th.ic{background:var(--y);display:grid;place-items:center}
+.tl li .th.ic svg{width:46px;height:46px;fill:none;stroke:var(--ink);stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.tl li .slot.th{border:1.5px dashed #E59A00;min-height:0;display:grid;place-items:center}
+@media (max-width:520px){.tl li{display:grid;grid-template-columns:92px 1fr;column-gap:14px;align-items:start}.tl li .th{grid-row:1/3;aspect-ratio:1;margin:12px 0 0}.tl time{justify-self:start}.tl li .slot.th .ph{font-size:9.5px;padding:4px}}
+
+.oc{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.oc article{border:1px solid var(--line)}
+.oc .slot{aspect-ratio:4/3;border:0;border-bottom:1.5px dashed #AEB8CE}
+.oc .tx{padding:16px}
+.oc h3{font-size:19px;font-weight:800;margin-bottom:8px}
+.oc p{font-size:15px;margin:0}
+.oc .shows{margin-top:12px;padding-top:10px;border-top:1.5px dashed #AEB8CE;font-size:14.5px;line-height:1.45;color:var(--soft)}
+.oc .shows b{display:table;font:700 11px/1 var(--mono);letter-spacing:.06em;text-transform:uppercase;color:var(--ink);background:var(--y);padding:3px 5px;margin:0 0 8px}
+
+.why{background:var(--tint);border-top:2px solid var(--ink);border-bottom:2px solid var(--ink)}
+.why .in{display:grid;grid-template-columns:1fr 1.4fr;gap:48px}
+.why p{font-size:17.5px}
+.why .pic{position:relative;margin-top:28px;max-width:440px}
+.why .pic .slot{aspect-ratio:4/3;box-shadow:6px 6px 0 var(--y)}
+.vlove{position:absolute;right:-30px;bottom:-40px;width:150px;animation:float 3.2s ease-in-out infinite alternate}
+.vlove svg{width:100%;height:auto;display:block}
+@media (max-width:860px){.why .pic{margin-bottom:36px}.vlove{right:-6px;width:118px}}
+.why .goal{font:700 21px/1.35 var(--disp);color:var(--ink);border-left:6px solid var(--y);padding-left:16px;margin-top:20px}
+
+footer{padding:36px 0 60px}
+footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;color:var(--soft);font-size:14px}
+
+/* lightbox */
+#lb{position:fixed;inset:0;background:rgba(14,18,34,.92);display:none;place-items:center;z-index:100;padding:24px}
+#lb.open{display:grid}
+#lb img{max-height:88vh;max-width:92vw;width:auto;background:#fff}
+#lb p{color:#fff;text-align:center;font-size:14px;margin-top:10px}
+#lbx{position:absolute;top:14px;right:18px;all:unset;color:#fff;font:700 28px/1 var(--body);cursor:pointer;position:absolute}
+
+/* mobile badge */
+.badge{display:none}
+
+@media (max-width:1020px){
+  .glance{grid-template-columns:repeat(2,1fr)}
+  .chips{grid-template-columns:repeat(3,1fr)}
+  .tl{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:860px){
+  .top nav{display:none}
+  .hero .wrap{grid-template-columns:1fr;gap:28px}
+  .hero .photo{order:-1}
+  .figs{grid-template-columns:repeat(2,1fr)}
+  .guide{grid-template-columns:1fr}
+  .chips{grid-template-columns:1fr 1fr}
+  .build{background:#fff}
+  .build .wrap{grid-template-columns:1fr;padding:0 20px}
+  .stage{display:none}
+  .steps{padding:0}
+  .cols,.two,.why .in{grid-template-columns:1fr}
+  .oc{grid-template-columns:1fr}
+  .org .depts{grid-template-columns:1fr}
+  .mosaic{height:auto;grid-template-columns:1fr 1fr;grid-template-rows:auto}
+  .mosaic>*:first-child{grid-column:1/3;grid-row:auto}
+  .mosaic img{aspect-ratio:4/3}
+  .slots{grid-template-columns:1fr 1fr}
+  .cols6{grid-template-columns:repeat(3,1fr)}
+  .model{grid-template-columns:1fr;gap:10px}.model svg{transform:rotate(90deg);height:40px;margin:0 auto}
+  .badge{display:flex;position:fixed;right:12px;bottom:12px;z-index:60;background:#fff;border:2px solid var(--ink);padding:6px 8px 6px 6px;align-items:center;gap:6px;box-shadow:4px 4px 0 var(--ink);opacity:0;transform:translateY(20px);transition:.3s;pointer-events:none}
+  .badge.show{opacity:1;transform:none}
+  .badge svg{height:84px;width:auto}
+  .badge .bc{font:700 11px/1.25 var(--mono);letter-spacing:.04em;text-transform:uppercase}
+  .badge .bc b{display:block;font:900 20px/1 var(--disp);color:var(--ink)}
+}
+@media (max-width:520px){
+  .wrap{padding:0 18px}
+  .tl{grid-template-columns:1fr}
+  .glance{grid-template-columns:1fr}
+  .sh{grid-template-columns:1fr}
+  .num{width:52px;height:52px;font-size:22px}
+  .lead{font-size:17.5px}
+  .chips{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}html{scroll-behavior:auto}}
+
+.vb09 .solid .n{fill:#1C2B6B;stroke:#0E1222;stroke-width:2.4;stroke-linejoin:round}
+.vb09 .solid .n2{fill:#2C3E8C;stroke:#0E1222;stroke-width:2.4;stroke-linejoin:round}
+.vb09 .solid .j{fill:#0E1222}
+.vb09 .solid .w{fill:#FBFBFC;stroke:#0E1222;stroke-width:2.6;stroke-linejoin:round}
+.vb09 .solid .ws{fill:#CDD3DE;stroke:none}
+.vb09 .solid .y{fill:#FFC21A;stroke:#0E1222;stroke-width:2.6;stroke-linejoin:round}
+.vb09 .solid .ys{fill:#E59A00;stroke:none}
+.vb09 .solid .g{fill:#5D6780;stroke:#0E1222;stroke-width:2;stroke-linejoin:round}
+.vb09 .solid .nf{fill:#1C2B6B;stroke:#0E1222;stroke-width:2;stroke-linejoin:round}
+.vb09 .solid .core{fill:#19B6C9;stroke:#0E1222;stroke-width:2}
+.vb09 .solid .coreh{fill:#E8FDFF}
+.vb09 .solid .visor{fill:#13203F;stroke:#0E1222;stroke-width:2.6;stroke-linejoin:round}
+.vb09 .solid .eye{fill:#2FD6E8}
+.vb09 .solid .eyeh{fill:#E8FDFF}
+.vb09 .solid .pl{stroke:#6F7FB8;stroke-width:1.6}
+.vb09 .solid .pl2{stroke:#0E1222;stroke-width:1.4;opacity:.45}
+.vb09 .stencil{font:900 20px/1 'Archivo',Arial,sans-serif;fill:#0E1222;letter-spacing:1px}
+.vb09 .stand .base{fill:#E9ECF2;stroke:#0E1222;stroke-width:1.8}
+.vb09 .stand .base2{fill:#C9D0DC;stroke:#0E1222;stroke-width:1.8}
+.vb09 .ghost *{fill:none!important;stroke:#AEB8CE;stroke-width:1.2;stroke-dasharray:3 3}
+.vb09 .ghost .ws,.vb09 .ghost .ys,.vb09 .ghost .pl,.vb09 .ghost .pl2,.vb09 .ghost text,.vb09 .ghost .j,.vb09 .ghost .coreh,.vb09 .ghost .eyeh{display:none}
+/* colour + motion pass */
+.ticker{background:var(--y);border-top:2px solid var(--ink);border-bottom:2px solid var(--ink);overflow:hidden;white-space:nowrap}
+.ticker .tr{display:inline-flex;animation:tick 40s linear infinite}
+.ticker .g{display:flex}
+.ticker span{font:800 17px/1 var(--disp);font-stretch:110%;text-transform:uppercase;padding:13px 0 13px 24px;display:inline-flex;align-items:center;gap:24px;color:var(--ink)}
+.ticker span::after{content:"";width:9px;height:9px;background:var(--ink);transform:rotate(45deg)}
+@keyframes tick{to{transform:translateX(-50%)}}
+#glance{background-color:var(--navy);background-image:linear-gradient(rgba(255,255,255,.06) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.06) 1px,transparent 1px);background-size:40px 40px;color:#fff}
+#glance .label .code{color:#8E9BD0}
+#glance .gcard{color:var(--ink);border-color:transparent;border-left-color:var(--y)}
+.gbot{align-self:center;width:150px;height:150px;border-radius:50%;background:var(--y);border:3px solid #fff;display:grid;place-items:center;padding:10px;animation:float 3.2s ease-in-out infinite alternate}
+.gbot svg{width:100%;height:100%}
+@keyframes float{to{transform:translateY(-8px)}}
+.slot{background:repeating-linear-gradient(-45deg,#FFF6D6 0 10px,#FFEDB0 10px 20px);border-color:#E59A00}
+.slot .ph{color:#8A5A00}
+.oc{gap:20px}
+.oc article{border:1.5px solid var(--ink);box-shadow:6px 6px 0 var(--y)}
+.oc .slot{border-bottom-color:#E59A00}
+.tl time{display:inline-block;background:var(--y);padding:4px 6px}
+.pc{display:none}
+.pc .part.new.on{animation:hl 1.2s ease-in-out 1s infinite alternate}
+@keyframes hl{to{filter:drop-shadow(0 0 6px #FFC21A)}}
+@media (max-width:860px){
+  .pc{display:grid;grid-template-columns:96px 1fr;gap:16px;align-items:center;border:1.5px solid var(--ink);padding:10px 16px 10px 10px;margin:0 0 24px;background-color:var(--tint);background-image:radial-gradient(#cdd3df 1px,transparent 1px);background-size:16px 16px}
+  .pc svg{width:96px;height:auto}
+  .pc .mono{font-size:10.5px;color:var(--soft)}
+  .pc b{display:block;font:900 21px/1.1 var(--disp);font-stretch:110%;text-transform:uppercase;margin:4px 0 0}
+}
+.rv{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s cubic-bezier(.2,.7,.2,1)}
+.rv.in{opacity:1;transform:none}
+.fig b,.kf b{background:none;color:var(--y);-webkit-text-stroke:2px var(--ink);paint-order:stroke fill;text-shadow:3px 3px 0 var(--ink)}
+.kf b .todo{-webkit-text-stroke:0;text-shadow:none}
+/* grade growth */
+.gpa{border:2px solid var(--ink);margin:0 0 28px;background:#fff;box-shadow:6px 6px 0 var(--y)}
+.gpa .gh{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;background:var(--ink);color:#fff;padding:10px 16px}
+.gpa .gh .mono{font-size:11.5px}
+.gpa .up{font:900 20px/1 var(--disp);font-stretch:110%;color:var(--ink);background:var(--y);border:2px solid #fff;padding:6px 10px;white-space:nowrap}
+.gpa .gb{padding:18px 16px 12px}
+.gpa .gr{display:grid;grid-template-columns:96px 1fr 82px;align-items:center;gap:14px;margin-bottom:14px}
+.gpa .gl{font:800 16px/1.1 var(--disp)}
+.gpa .gl small{display:block;font:500 12px/1.3 var(--body);color:var(--soft);margin-top:3px}
+.gpa .gt{position:relative;height:30px;border:2px solid var(--ink);background-color:var(--tint);background-image:linear-gradient(90deg,transparent calc(25% - 1px),#C9D0DC calc(25% - 1px),#C9D0DC 25%,transparent 25%,transparent calc(50% - 1px),#C9D0DC calc(50% - 1px),#C9D0DC 50%,transparent 50%,transparent calc(75% - 1px),#C9D0DC calc(75% - 1px),#C9D0DC 75%,transparent 75%)}
+.gpa .gt i{position:absolute;left:0;top:0;bottom:0;width:0;background:var(--y);border-right:3px solid var(--ink);transition:width 1.2s cubic-bezier(.2,.7,.2,1)}
+.gpa .gr:nth-child(2) .gt i{transition-delay:.35s;background:var(--yd)}
+.gpa.go .gt i{width:var(--w)}
+.gpa .gr b{font:900 34px/1 var(--disp);font-stretch:104%;color:var(--y);-webkit-text-stroke:2px var(--ink);paint-order:stroke fill;text-shadow:3px 3px 0 var(--ink)}
+.gpa .sc{display:grid;grid-template-columns:96px 1fr 82px;gap:14px}
+.gpa .sc div{display:flex;justify-content:space-between;font:700 10.5px/1 var(--mono);color:var(--soft)}
+.gpa .gn{font-size:13px;color:var(--soft);margin:10px 0 0;line-height:1.4}
+@media (max-width:520px){.gpa .gr,.gpa .sc{grid-template-columns:72px 1fr 64px;gap:10px}.gpa .gr b{font-size:26px}.gpa .gl{font-size:14px}}
+@media (prefers-reduced-motion:reduce){.gpa .gt i{width:var(--w)}}
+/* VinUni plan */
+.plan{margin-top:24px}
+.plan h3{font:700 12px/1.3 var(--mono);letter-spacing:.08em;text-transform:uppercase;padding-bottom:8px;border-bottom:1.5px solid var(--ink);margin:0 0 12px}
+.plan ul{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.plan li{background:#fff;border:1.5px solid var(--ink);box-shadow:4px 4px 0 var(--y);padding:12px 14px;display:grid;grid-template-columns:auto 1fr;column-gap:12px;align-items:start}
+.plan .tg{grid-row:1/3;font:700 10.5px/1 var(--mono);letter-spacing:.06em;text-transform:uppercase;background:var(--y);border:1.5px solid var(--ink);padding:5px 6px;margin-top:2px}
+.plan b{font:800 17px/1.25 var(--disp)}
+.plan b span{font:700 11px/1 var(--mono);color:var(--soft);margin-left:6px;letter-spacing:.04em}
+.plan small{font-size:14.5px;line-height:1.45;color:var(--soft);display:block;margin-top:4px}
+/* BIDV story */
+.story{border:2px solid var(--ink);background:#FFF6D6;padding:18px 20px;box-shadow:6px 6px 0 var(--ink)}
+.story h3{border-bottom-color:var(--ink)}
+.story p{font-size:17px;line-height:1.6;margin:0}
+.story p b{background:linear-gradient(transparent 60%,var(--y) 60%);padding:0 2px}
+/* calmer motion: play once, then rest */
+.ticker .tr{animation:none;display:flex;flex-wrap:wrap;justify-content:center;white-space:normal}
+.ticker .g[aria-hidden]{display:none}
+.ticker .g{flex-wrap:wrap;justify-content:center}
+.gbot,.lbot,.vlove{animation-iteration-count:2!important}
+.pc .part.new.on{animation-iteration-count:4}
+@media (max-width:860px){.badge{display:none!important}}
+/* palette: CBM yellow + navy + red accents; fonts: Dela Gothic One / Be Vietnam Pro / Chakra Petch */
+html{font-synthesis:none}
+:root{--ink:#14213D;--red:#14213D;--rd:#D62839;--disp:'Dela Gothic One',system-ui,sans-serif;--body:'Be Vietnam Pro',system-ui,sans-serif;--mono:'Chakra Petch',ui-monospace,monospace;--jp:'Dela Gothic One',sans-serif}
+.mono{font-weight:700;letter-spacing:.07em}
+.hero h1{font-size:clamp(42px,6vw,84px);letter-spacing:0;line-height:1}
+.msg{font-family:var(--body);font-weight:700;letter-spacing:-.01em}
+.fig b{font-size:clamp(24px,2.5vw,32px)!important}
+.kf b{font-size:clamp(26px,2.7vw,32px)!important}
+.sh h2{font-size:clamp(26px,2.8vw,36px);line-height:1.12}
+.sec h2.big{font-size:clamp(28px,3.4vw,42px)}
+.vb09 .stencil{font-family:'Dela Gothic One',Arial,sans-serif;font-weight:400}
+.top nav a:hover{color:var(--rd)}
+.kicker::before{background:var(--rd)}
+.sh .mono .jp,.stage .hd .jp{color:var(--rd)}
+.guide .gh .jp{display:inline-block;color:#fff;background:var(--rd);padding:5px 9px;font-size:15px;margin-top:12px}
+.next b{color:var(--rd)}
+.res li::before{background:var(--rd)!important}
+.tl li.nx::before{background:var(--rd)}
+.gpa .up{background:var(--rd)!important;color:#fff!important}
+.plan li:nth-child(3) .tg{background:var(--rd);color:#fff}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#top"><span class="tag mono">VB-09</span><b>Nguyen Vinh Bao</b></a>
+    <nav aria-label="Main">
+      <a href="#build">Projects</a><a href="#glance">At a glance</a><a href="#journey">Journey</a><a href="#why">Why VinUni</a>
+    </nav>
+    </div>
+</header>
+
+<main id="main">
+<section class="hero" id="top">
+  <div class="wrap">
+    <div>
+      <div class="kicker mono">Portfolio · Applying to VinUni · BBA, Finance concentration</div>
+      <h1><span>Nguyen</span><span>Vinh Bao</span></h1>
+      <p class="msg">I want to work in finance that people can trust.</p>
+      <p class="sub">Grade 12 at Vinschool The Harmony · BIDV Private Banking intern, 2025 and 2026 · Project President, Christmas of Giving 2026</p>
+      <div class="figs">
+        <div class="fig" style="--w:100%"><b data-count="75" data-pre="VND " data-suf="M">VND 75M</b><div class="bar"><i></i></div><span>raised for patients and families</span></div>
+        <div class="fig" style="--w:100%"><b data-count="5">5</b><div class="bar"><i></i></div><span>hospitals in Hanoi</span></div>
+        <div class="fig" style="--w:100%"><b data-count="2">2</b><div class="bar"><i></i></div><span>internships at BIDV Private Banking</span></div>
+        <div class="fig" style="--w:100%"><b>9.28</b><div class="bar"><i></i></div><span>Grade 11 year average, out of 10</span></div>
+      </div>
+      <div class="cta"><a class="btn fill" href="#build">See my projects</a><a class="btn" href="#glance">At a glance</a></div>
+    </div>
+    <figure class="photo" style="margin:0">
+      <div class="frame"><span class="br"></span>
+        <div style="position:relative">
+          <img src="images/photos/p2-team-five.jpg" alt="Nguyen Vinh Bao, second from left in a grey hoodie, with four other student volunteers at the mountain school where they installed solar power" width="1600" height="900">
+          <div class="me" aria-hidden="true"><b>ME</b><i></i></div>
+        </div>
+      </div>
+      <figcaption class="cap"><span>With my team at the mountain school where we installed solar power. I'm second from the left.</span><span class="mono">IMG 01</span></figcaption>
+    </figure>
+  </div>
+  <div class="wrap" style="display:block;margin-top:40px">
+    <div class="guide">
+      <div class="gh">
+        <div><h2>Assembly manual</h2><span class="jp" lang="ja">組立説明書</span></div>
+        <div class="gbot" id="gbot" aria-hidden="true"></div>
+        <span class="mono ghw">How this site works</span>
+      </div>
+      <div class="gb">
+        <p>I build <b>model robot kits</b>, so this site works like a <b>kit manual</b>. As you scroll, my robot <b>VB-09</b> is built one part at a time, <b>one part for each section</b> below. It is <b>yellow</b>, the colour of VinUni's <b>College of Business and Management</b>. The labels are in Japanese because I <b>lived in Japan for 4 years</b>. <span lang="ja">組立説明書</span> means "assembly manual".</p>
+        <div class="chips">
+          <a class="chip" href="#step1"><span class="n">01</span><span class="p">Frame</span><span class="t">My studies</span></a>
+          <a class="chip" href="#step2"><span class="n">02</span><span class="p">Shield</span><span class="t">Christmas of Giving 2026</span></a>
+          <a class="chip" href="#step3"><span class="n">03</span><span class="p">Power pack</span><span class="t">Solar power for a mountain school</span></a>
+          <a class="chip" href="#step4"><span class="n">04</span><span class="p">Armour</span><span class="t">Two internships at BIDV</span></a>
+          <a class="chip" href="#step5"><span class="n">05</span><span class="p">Head unit</span><span class="t">Research on financial advice</span></a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="ticker" role="region" aria-label="Key facts"><div class="tr"><div class="g"><span>VND 75M raised</span><span>5 hospitals in Hanoi</span><span>2 internships at BIDV Private Banking</span><span>Solar power for a mountain school</span><span>1 research paper</span><span>9.28 Grade 11 average</span><span>JLPT N3 Japanese</span></div><div class="g" aria-hidden="true"><span>VND 75M raised</span><span>5 hospitals in Hanoi</span><span>2 internships at BIDV Private Banking</span><span>Solar power for a mountain school</span><span>1 research paper</span><span>JLPT N3 · IELTS [score]</span></div></div></div>
+
+<section class="sec" id="glance">
+  <div class="wrap">
+    <div class="label mono"><span>At a glance</span><span class="code">VB-00</span></div>
+    <h2 class="big">My application in five lines</h2>
+    <div class="glance">
+      <article class="gcard"><div class="gi"><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M2 9l10-5 10 5-10 5z"/><path d="M6 11v5c3 2 9 2 12 0v-5"/><path d="M22 9v5"/></svg></span><span class="mono">VB-01</span></div><h3>Academic ability</h3><p>Year average up from <b>8.99</b> to <b>9.28</b>. Academic Excellence Award in <b>Grades 10 and 11</b>. IELTS <span class="todo">[score]</span> (Listening <span class="todo">[score]</span>). <b>JLPT N3</b> in Japanese.</p></article>
+      <article class="gcard"><div class="gi"><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 17l6-6 4 4 8-8"/><path d="M15 7h6v6"/></svg></span><span class="mono">VB-02</span></div><h3>Aspiration</h3><p><b>Two internships</b> at <b>BIDV</b>, <b class="w">one of Vietnam's largest banks</b>, in its Private Banking Centre. My goal is a career in <b class="w">private banking and wealth management</b>.</p></article>
+      <article class="gcard"><div class="gi"><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M9 18h6"/><path d="M10 21h4"/><path d="M12 3a6 6 0 0 0-4 10.5c.8.8 1 1.5 1 2.5h6c0-1 .2-1.7 1-2.5A6 6 0 0 0 12 3z"/></svg></span><span class="mono">VB-03</span></div><h3>Creativity</h3><p>Redesigned our charity budget: instead of <b>VND 100,000</b> for each child, we gave <b>VND 1,000,000</b> each to the <b>10 families</b> in greatest need. Designed a <b>16-question</b> survey on whether students check financial advice.</p></article>
+      <article class="gcard"><div class="gi"><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 20s-7-4.4-9-9a4.5 4.5 0 0 1 9-3 4.5 4.5 0 0 1 9 3c-2 4.6-9 9-9 9z"/></svg></span><span class="mono">VB-04</span></div><h3>Commitment to community</h3><p><b>VND 75 million</b> for patients and families at <b>5 hospitals</b>. Solar power and lighting for a mountain school.</p></article>
+      <article class="gcard"><div class="gi"><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 21V4"/><path d="M5 4h12l-2 4 2 4H5"/></svg></span><span class="mono">VB-05</span></div><h3>Leadership</h3><p>Project President of Christmas of Giving 2026. Raised <b>VND 75 million</b> from sponsors, wrote the hospital proposal, budgeted <b>60 gift packs</b> and <b>10 family grants</b> for one hospital, and reported back to every sponsor.</p></article>
+    </div>
+  </div>
+</section>
+
+<section class="build" id="build" aria-label="Projects">
+  <div class="wrap">
+    <aside class="stage" aria-label="Robot build progress">
+      <div class="hd"><b>VB-09</b><span class="jp" lang="ja">組立中 · assembly</span></div>
+      <div class="robot" id="robot">
+        <div class="callout" id="callout"></div>
+        <svg class="vb09" viewBox="0 0 360 430" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="VB-09, an original small robot drawing that is built part by part as you scroll">
+<g class="ghost" aria-hidden="true"><g><polygon class="n" points="104,160 128,150 140,160 136,210 112,214 98,190"/><polygon class="n" points="256,160 232,150 220,160 224,210 248,214 262,190"/><rect class="g" x="96" y="204" width="22" height="18" rx="5"/><rect class="g" x="242" y="204" width="22" height="18" rx="5"/><polygon class="w" points="104,160 128,150 132,156 110,166"/><polygon class="w" points="256,160 232,150 228,156 250,166"/></g><g><rect class="n" x="168" y="170" width="24" height="20" rx="4"/><polygon class="n" points="146,186 180,186 180,262 156,262 142,222"/><polygon class="n" points="214,186 180,186 180,262 204,262 218,222"/><line class="pl" x1="150" y1="204" x2="176" y2="204"/><line class="pl" x1="210" y1="204" x2="184" y2="204"/><line class="pl" x1="149" y1="220" x2="176" y2="220"/><line class="pl" x1="211" y1="220" x2="184" y2="220"/><line class="pl" x1="152" y1="236" x2="176" y2="236"/><line class="pl" x1="208" y1="236" x2="184" y2="236"/><circle class="n2" cx="130" cy="200" r="15"/><circle class="n2" cx="230" cy="200" r="15"/><circle class="j" cx="130" cy="200" r="6"/><circle class="j" cx="230" cy="200" r="6"/><rect class="n" x="119" y="212" width="22" height="40" rx="8"/><rect class="n" x="219" y="212" width="22" height="40" rx="8"/><circle class="n2" cx="130" cy="262" r="16"/><circle class="n2" cx="230" cy="262" r="16"/><line class="pl" x1="120" y1="260" x2="140" y2="260"/><line class="pl" x1="240" y1="260" x2="220" y2="260"/><line class="pl" x1="121" y1="267" x2="139" y2="267"/><line class="pl" x1="239" y1="267" x2="221" y2="267"/><polygon class="n2" points="150,258 180,258 180,290 158,286"/><polygon class="n2" points="210,258 180,258 180,290 202,286"/><circle class="n2" cx="160" cy="292" r="11"/><circle class="n2" cx="200" cy="292" r="11"/><circle class="j" cx="160" cy="292" r="4.5"/><circle class="j" cx="200" cy="292" r="4.5"/><rect class="n" x="149" y="298" width="22" height="50" rx="6"/><rect class="n" x="189" y="298" width="22" height="50" rx="6"/><rect class="n" x="138" y="352" width="44" height="24" rx="6"/><rect class="n" x="178" y="352" width="44" height="24" rx="6"/></g><g><polygon class="y" points="140,186 172,186 166,202 166,228 172,244 150,246 136,226"/><polygon class="y" points="220,186 188,186 194,202 194,228 188,244 210,246 224,226"/><polygon class="ys" points="136,226 150,246 172,244 164,232"/><polygon class="ys" points="224,226 210,246 188,244 196,232"/><rect class="w" x="170" y="184" width="10" height="14" rx="2"/><rect class="w" x="180" y="184" width="10" height="14" rx="2"/><path class="y" d="M96 196 Q100 176 124 176 L148 182 Q154 198 148 216 L118 222 Q98 220 96 196 Z"/><path class="y" d="M264 196 Q260 176 236 176 L212 182 Q206 198 212 216 L242 222 Q262 220 264 196 Z"/><path class="ys" d="M96 196 Q98 220 118 222 L148 216 L146 206 L118 210 Q102 208 96 196 Z"/><path class="ys" d="M264 196 Q262 220 242 222 L212 216 L214 206 L242 210 Q258 208 264 196 Z"/><rect class="w" x="108" y="186" width="30" height="7" rx="3"/><rect class="w" x="222" y="186" width="30" height="7" rx="3"/><rect class="w" x="116" y="226" width="28" height="26" rx="6"/><rect class="w" x="216" y="226" width="28" height="26" rx="6"/><rect class="ws" x="116" y="242" width="28" height="10" rx="0"/><rect class="ws" x="216" y="242" width="28" height="10" rx="0"/><polygon class="w" points="146,262 180,262 180,276 150,276"/><polygon class="w" points="214,262 180,262 180,276 210,276"/><polygon class="y" points="146,278 176,278 174,300 152,304 142,290"/><polygon class="y" points="214,278 184,278 186,300 208,304 218,290"/><polygon class="ys" points="142,290 152,304 174,300 170,294"/><polygon class="ys" points="218,290 208,304 186,300 190,294"/><rect class="w" x="176" y="278" width="4" height="26" rx="0"/><rect class="w" x="180" y="278" width="4" height="26" rx="0"/><polygon class="y" points="142,312 178,312 180,344 174,356 146,356 140,340"/><polygon class="y" points="218,312 182,312 180,344 186,356 214,356 220,340"/><polygon class="ys" points="140,340 146,356 160,356 152,336"/><polygon class="ys" points="220,340 214,356 200,356 208,336"/><rect class="nf" x="150" y="318" width="20" height="12" rx="3"/><rect class="nf" x="190" y="318" width="20" height="12" rx="3"/><polygon class="w" points="134,354 180,354 182,380 128,380 126,368"/><polygon class="w" points="226,354 180,354 178,380 232,380 234,368"/><polygon class="ws" points="126,368 128,380 142,380 140,366"/><polygon class="ws" points="234,368 232,380 218,380 220,366"/><rect class="nf" x="148" y="360" width="26" height="8" rx="3"/><rect class="nf" x="186" y="360" width="26" height="8" rx="3"/></g><g><circle class="n2" cx="180" cy="214" r="15"/><circle class="core" cx="180" cy="214" r="10"/><circle class="coreh" cx="176" cy="210" r="3.5"/><rect class="core" x="166" y="244" width="12" height="8" rx="2"/><rect class="core" x="182" y="244" width="12" height="8" rx="2"/></g><g><path class="y" d="M178 10 L186 10 L190 46 L172 46 Z"/><path class="ys" d="M180 10 L186 10 L190 46 L181 46 Z"/><circle class="y" cx="98" cy="112" r="20"/><circle class="y" cx="262" cy="112" r="20"/><circle class="nf" cx="98" cy="112" r="9"/><circle class="nf" cx="262" cy="112" r="9"/><path class="w" d="M180 36 Q238 36 254 70 L262 118 Q262 152 238 166 L180 172 L122 166 Q98 152 98 118 L106 70 Q122 36 180 36 Z"/><path class="ws" d="M98 118 Q98 152 122 166 L180 172 L238 166 Q262 152 262 118 L258 138 Q250 156 230 160 L180 164 L130 160 Q110 156 102 138 Z"/><path class="y" d="M120 66 Q180 40 240 66 L246 86 L114 86 Z"/><path class="ys" d="M180 50 Q218 52 240 66 L246 86 L180 86 Z"/><path class="visor" d="M116 94 L244 94 Q250 94 248 102 L242 128 Q240 134 232 134 L128 134 Q120 134 118 128 L112 102 Q110 94 116 94 Z"/><path class="eye" d="M134 104 L166 104 L162 124 L138 124 Z"/><path class="eye" d="M226 104 L194 104 L198 124 L222 124 Z"/><path class="eyeh" d="M138 106 L150 106 L148 112 L138 112 Z"/><path class="eyeh" d="M210 106 L222 106 L221 112 L211 112 Z"/><rect class="nf" x="164" y="142" width="32" height="16" rx="4"/><line class="pl" x1="170" y1="147" x2="190" y2="147"/><line class="pl" x1="170" y1="152" x2="190" y2="152"/><line class="pl2" x1="128" y1="74" x2="146" y2="68"/><line class="pl2" x1="232" y1="74" x2="214" y2="68"/></g><g><path class="w" d="M246 206 L316 206 Q324 206 324 214 L322 282 Q318 312 284 330 Q250 312 246 282 Z"/><path class="ws" d="M285 206 L316 206 Q324 206 324 214 L322 282 Q318 312 284 330 Z"/><path class="y" d="M256 218 L314 218 L312 280 Q308 302 284 316 Q260 302 256 280 Z"/><path class="ys" d="M285 218 L314 218 L312 280 Q308 302 284 316 Z"/><rect class="nf" x="256" y="246" width="58" height="12" rx="0"/><text class="stencil" x="285" y="292" text-anchor="middle">VB</text></g></g>
+<g class="stand"><polygon class="base" points="110,384 250,384 266,398 94,398"/><polygon class="base2" points="94,398 266,398 260,408 100,408"/></g>
+<g class="solid"><g class="part" data-step="3" style="--dx:0px;--dy:-30px"><polygon class="n" points="104,160 128,150 140,160 136,210 112,214 98,190"/><polygon class="n" points="256,160 232,150 220,160 224,210 248,214 262,190"/><rect class="g" x="96" y="204" width="22" height="18" rx="5"/><rect class="g" x="242" y="204" width="22" height="18" rx="5"/><polygon class="w" points="104,160 128,150 132,156 110,166"/><polygon class="w" points="256,160 232,150 228,156 250,166"/></g><g class="part" data-step="1" style="--dx:0px;--dy:0px"><rect class="n" x="168" y="170" width="24" height="20" rx="4"/><polygon class="n" points="146,186 180,186 180,262 156,262 142,222"/><polygon class="n" points="214,186 180,186 180,262 204,262 218,222"/><line class="pl" x1="150" y1="204" x2="176" y2="204"/><line class="pl" x1="210" y1="204" x2="184" y2="204"/><line class="pl" x1="149" y1="220" x2="176" y2="220"/><line class="pl" x1="211" y1="220" x2="184" y2="220"/><line class="pl" x1="152" y1="236" x2="176" y2="236"/><line class="pl" x1="208" y1="236" x2="184" y2="236"/><circle class="n2" cx="130" cy="200" r="15"/><circle class="n2" cx="230" cy="200" r="15"/><circle class="j" cx="130" cy="200" r="6"/><circle class="j" cx="230" cy="200" r="6"/><rect class="n" x="119" y="212" width="22" height="40" rx="8"/><rect class="n" x="219" y="212" width="22" height="40" rx="8"/><circle class="n2" cx="130" cy="262" r="16"/><circle class="n2" cx="230" cy="262" r="16"/><line class="pl" x1="120" y1="260" x2="140" y2="260"/><line class="pl" x1="240" y1="260" x2="220" y2="260"/><line class="pl" x1="121" y1="267" x2="139" y2="267"/><line class="pl" x1="239" y1="267" x2="221" y2="267"/><polygon class="n2" points="150,258 180,258 180,290 158,286"/><polygon class="n2" points="210,258 180,258 180,290 202,286"/><circle class="n2" cx="160" cy="292" r="11"/><circle class="n2" cx="200" cy="292" r="11"/><circle class="j" cx="160" cy="292" r="4.5"/><circle class="j" cx="200" cy="292" r="4.5"/><rect class="n" x="149" y="298" width="22" height="50" rx="6"/><rect class="n" x="189" y="298" width="22" height="50" rx="6"/><rect class="n" x="138" y="352" width="44" height="24" rx="6"/><rect class="n" x="178" y="352" width="44" height="24" rx="6"/></g><g class="part" data-step="4" style="--dx:0px;--dy:0px"><polygon class="y" points="140,186 172,186 166,202 166,228 172,244 150,246 136,226"/><polygon class="y" points="220,186 188,186 194,202 194,228 188,244 210,246 224,226"/><polygon class="ys" points="136,226 150,246 172,244 164,232"/><polygon class="ys" points="224,226 210,246 188,244 196,232"/><rect class="w" x="170" y="184" width="10" height="14" rx="2"/><rect class="w" x="180" y="184" width="10" height="14" rx="2"/><path class="y" d="M96 196 Q100 176 124 176 L148 182 Q154 198 148 216 L118 222 Q98 220 96 196 Z"/><path class="y" d="M264 196 Q260 176 236 176 L212 182 Q206 198 212 216 L242 222 Q262 220 264 196 Z"/><path class="ys" d="M96 196 Q98 220 118 222 L148 216 L146 206 L118 210 Q102 208 96 196 Z"/><path class="ys" d="M264 196 Q262 220 242 222 L212 216 L214 206 L242 210 Q258 208 264 196 Z"/><rect class="w" x="108" y="186" width="30" height="7" rx="3"/><rect class="w" x="222" y="186" width="30" height="7" rx="3"/><rect class="w" x="116" y="226" width="28" height="26" rx="6"/><rect class="w" x="216" y="226" width="28" height="26" rx="6"/><rect class="ws" x="116" y="242" width="28" height="10" rx="0"/><rect class="ws" x="216" y="242" width="28" height="10" rx="0"/><polygon class="w" points="146,262 180,262 180,276 150,276"/><polygon class="w" points="214,262 180,262 180,276 210,276"/><polygon class="y" points="146,278 176,278 174,300 152,304 142,290"/><polygon class="y" points="214,278 184,278 186,300 208,304 218,290"/><polygon class="ys" points="142,290 152,304 174,300 170,294"/><polygon class="ys" points="218,290 208,304 186,300 190,294"/><rect class="w" x="176" y="278" width="4" height="26" rx="0"/><rect class="w" x="180" y="278" width="4" height="26" rx="0"/><polygon class="y" points="142,312 178,312 180,344 174,356 146,356 140,340"/><polygon class="y" points="218,312 182,312 180,344 186,356 214,356 220,340"/><polygon class="ys" points="140,340 146,356 160,356 152,336"/><polygon class="ys" points="220,340 214,356 200,356 208,336"/><rect class="nf" x="150" y="318" width="20" height="12" rx="3"/><rect class="nf" x="190" y="318" width="20" height="12" rx="3"/><polygon class="w" points="134,354 180,354 182,380 128,380 126,368"/><polygon class="w" points="226,354 180,354 178,380 232,380 234,368"/><polygon class="ws" points="126,368 128,380 142,380 140,366"/><polygon class="ws" points="234,368 232,380 218,380 220,366"/><rect class="nf" x="148" y="360" width="26" height="8" rx="3"/><rect class="nf" x="186" y="360" width="26" height="8" rx="3"/></g><g class="part" data-step="3" style="--dx:0px;--dy:0px"><circle class="n2" cx="180" cy="214" r="15"/><circle class="core" cx="180" cy="214" r="10"/><circle class="coreh" cx="176" cy="210" r="3.5"/><rect class="core" x="166" y="244" width="12" height="8" rx="2"/><rect class="core" x="182" y="244" width="12" height="8" rx="2"/></g><g class="part" data-step="5" style="--dx:0px;--dy:-60px"><path class="y" d="M178 10 L186 10 L190 46 L172 46 Z"/><path class="ys" d="M180 10 L186 10 L190 46 L181 46 Z"/><circle class="y" cx="98" cy="112" r="20"/><circle class="y" cx="262" cy="112" r="20"/><circle class="nf" cx="98" cy="112" r="9"/><circle class="nf" cx="262" cy="112" r="9"/><path class="w" d="M180 36 Q238 36 254 70 L262 118 Q262 152 238 166 L180 172 L122 166 Q98 152 98 118 L106 70 Q122 36 180 36 Z"/><path class="ws" d="M98 118 Q98 152 122 166 L180 172 L238 166 Q262 152 262 118 L258 138 Q250 156 230 160 L180 164 L130 160 Q110 156 102 138 Z"/><path class="y" d="M120 66 Q180 40 240 66 L246 86 L114 86 Z"/><path class="ys" d="M180 50 Q218 52 240 66 L246 86 L180 86 Z"/><path class="visor" d="M116 94 L244 94 Q250 94 248 102 L242 128 Q240 134 232 134 L128 134 Q120 134 118 128 L112 102 Q110 94 116 94 Z"/><path class="eye" d="M134 104 L166 104 L162 124 L138 124 Z"/><path class="eye" d="M226 104 L194 104 L198 124 L222 124 Z"/><path class="eyeh" d="M138 106 L150 106 L148 112 L138 112 Z"/><path class="eyeh" d="M210 106 L222 106 L221 112 L211 112 Z"/><rect class="nf" x="164" y="142" width="32" height="16" rx="4"/><line class="pl" x1="170" y1="147" x2="190" y2="147"/><line class="pl" x1="170" y1="152" x2="190" y2="152"/><line class="pl2" x1="128" y1="74" x2="146" y2="68"/><line class="pl2" x1="232" y1="74" x2="214" y2="68"/></g><g class="part" data-step="2" style="--dx:60px;--dy:0px"><path class="w" d="M246 206 L316 206 Q324 206 324 214 L322 282 Q318 312 284 330 Q250 312 246 282 Z"/><path class="ws" d="M285 206 L316 206 Q324 206 324 214 L322 282 Q318 312 284 330 Z"/><path class="y" d="M256 218 L314 218 L312 280 Q308 302 284 316 Q260 302 256 280 Z"/><path class="ys" d="M285 218 L314 218 L312 280 Q308 302 284 316 Z"/><rect class="nf" x="256" y="246" width="58" height="12" rx="0"/><text class="stencil" x="285" y="292" text-anchor="middle">VB</text></g></g></svg>
+      </div>
+      <ol class="plist" id="plist">
+        <li data-n="1"><a href="#step1"><span class="box"></span><span>Frame · My studies</span><span class="pn">01</span></a></li>
+        <li data-n="2"><a href="#step2"><span class="box"></span><span>Shield · Christmas of Giving</span><span class="pn">02</span></a></li>
+        <li data-n="3"><a href="#step3"><span class="box"></span><span>Power pack · Solar power</span><span class="pn">03</span></a></li>
+        <li data-n="4"><a href="#step4"><span class="box"></span><span>Armour · BIDV internships</span><span class="pn">04</span></a></li>
+        <li data-n="5"><a href="#step5"><span class="box"></span><span>Head unit · Research</span><span class="pn">05</span></a></li>
+      </ol>
+      <div class="count"><span>Parts attached</span><span id="cnt">0 / 5</span></div>
+      <div class="segs" id="segs"><i></i><i></i><i></i><i></i><i></i></div>
+    </aside>
+
+    <div class="steps">
+
+<!-- STEP 1 -->
+<article class="step" id="step1" data-step="1" data-part="Frame" data-what="My studies">
+  <div class="sh"><div class="num">01</div><div>
+    <div class="mono">Step 01 · Part: Frame <span class="jp" lang="ja">フレーム</span></div>
+    <h2>My studies</h2>
+    <div class="meta">Vinschool The Harmony, Hanoi · Grades 10 to 12</div>
+  </div></div>
+  <p class="lead">Every other part of the robot attaches to the frame. For me, that is school. My year average went up from <b>8.99</b> in Grade 10 to <b>9.28</b> in Grade 11, and I learn outside class too: Japanese, English and economics.</p>
+  <div class="kf">
+    <div><span class="ki" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 2h8l-2 7h-4z"/><circle cx="12" cy="15" r="6"/><path d="M12 12.5l.8 1.7 1.8.2-1.3 1.2.4 1.8-1.7-.9-1.7.9.4-1.8-1.3-1.2 1.8-.2z"/></svg></span><b>2</b><span>Academic Excellence Awards, Grades 10 and 11</span></div>
+    <div><span class="ki jpf" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="14" stroke-width="1.2"/><circle class="sun" cx="12" cy="12" r="4.2"/></svg></span><b>N3</b><span>Japanese-Language Proficiency Test, Dec 2023</span></div>
+    <div><span class="ki" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 4h16v12H10l-5 4v-4H4z"/><path d="M8 8.5h8M8 12h5"/></svg></span><b>9.28</b><span>Grade 11 year average, up from 8.99</span></div>
+    <div><span class="ki" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 5c6 1.6 12 1.6 18 0"/><path d="M5 9.5h14"/><path d="M7 6v15M17 6v15"/><path d="M12 6.5v3"/></svg></span><b>4</b><span>years living in Japan</span></div>
+  </div>
+  <div class="gpa" id="gpa" role="img" aria-label="Year average out of 10: 8.99 in Grade 10, 9.28 in Grade 11, an increase of 0.29">
+    <div class="gh"><span class="mono">My year average · out of 10</span><span class="up">▲ +0.29</span></div>
+    <div class="gb">
+      <div class="gr"><span class="gl">Grade 10<small>2024–25</small></span><div class="gt"><i style="--w:49.5%"></i></div><b>8.99</b></div>
+      <div class="gr"><span class="gl">Grade 11<small>2025–26</small></span><div class="gt"><i style="--w:64%"></i></div><b>9.28</b></div>
+      <div class="sc" aria-hidden="true"><span></span><div><span>8.0</span><span>8.5</span><span>9.0</span><span>9.5</span><span>10</span></div><span></span></div>
+      <p class="gn">The bars start at 8.0 so the change is easy to see. Both years earned the Academic Excellence Award.</p>
+    </div>
+  </div>
+  <script>(()=>{const g=document.getElementById('gpa');if(!('IntersectionObserver' in window)){g.classList.add('go');return}new IntersectionObserver((es,o)=>{if(es[0].isIntersecting){g.classList.add('go');o.disconnect()}},{threshold:.35}).observe(g)})()</script>
+  <div class="cols">
+    <div class="blk"><h3>Awards <small>VB-01.1</small></h3>
+      <ul class="res">
+        <li><b>Academic Excellence Award</b>, Grade 10 (May 2025)</li>
+        <li>Outstanding Effort Award, Grade 10 (May 2025)</li>
+        <li><b>Academic Excellence Award</b>, Grade 11 (May 2026)</li>
+      </ul>
+    </div>
+    <div class="blk"><h3>Languages <small>VB-01.2</small></h3>
+      <ul class="res">
+        <li>Japanese: lived in Japan for <b>4 years</b> as a child, passed <b>JLPT N3</b> in December 2023</li>
+        <li>English: IELTS <span class="todo">[score]</span> overall, Listening <span class="todo">[score]</span> (<span class="todo">[month, year]</span>)</li>
+      </ul>
+    </div>
+    <div class="blk full"><h3>Evidence <small>Tap to enlarge</small></h3>
+      <div class="ev">
+        <button type="button" data-big="images/evidence/award-academic-excellence-g10.jpg"><img src="images/evidence/award-academic-excellence-g10.jpg" alt="Academic Excellence Award certificate, Grade 10" loading="lazy"><span>Academic Excellence, Grade 10</span></button>
+        <button type="button" data-big="images/evidence/award-academic-excellence-g11.jpg"><img src="images/evidence/award-academic-excellence-g11.jpg" alt="Academic Excellence Award certificate, Grade 11" loading="lazy"><span>Academic Excellence, Grade 11</span></button>
+        <button type="button" data-big="images/evidence/award-outstanding-effort-g10.jpg"><img src="images/evidence/award-outstanding-effort-g10.jpg" alt="Outstanding Effort Award certificate, Grade 10" loading="lazy"><span>Outstanding Effort, Grade 10</span></button>
+        <button type="button" data-big="images/evidence/jlpt-n3-certificate.jpg"><img src="images/evidence/jlpt-n3-certificate.jpg" alt="Japanese-Language Proficiency Test N3 certificate" loading="lazy"><span>JLPT N3 certificate</span></button>
+      </div>
+    </div>
+  </div>
+</article>
+
+<!-- STEP 2 -->
+<article class="step" id="step2" data-step="2" data-part="Shield" data-what="Christmas of Giving">
+  <div class="sh xm"><div class="num">02</div><div>
+    <div class="mono">Step 02 · Part: Shield <span class="jp" lang="ja">シールド</span></div>
+    <h2>Christmas of Giving 2026</h2>
+    <div class="meta">Project President · Nov to Dec 2026 · Hanoi · Co-led with Nguyen Ha Lam, Vice President</div>
+  </div><div class="xmas" aria-hidden="true"><svg viewBox="0 0 64 64"><rect x="10" y="30" width="44" height="26" fill="#fff"/><rect x="6" y="22" width="52" height="10" fill="#fff"/><rect x="28" y="22" width="8" height="34" fill="#FFC21A"/><path d="M32 22c-4-8-14-10-14-4s8 4 14 4z" fill="#FFC21A"/><path d="M32 22c4-8 14-10 14-4s-8 4-14 4z" fill="#FFC21A"/><path d="M52 4v10M47 9h10M48.5 5.5l7 7M55.5 5.5l-7 7" stroke-width="1.8"/><path d="M10 8l1.5 3 3 .5-2.2 2 .6 3-2.9-1.5-2.9 1.5.6-3-2.2-2 3-.5z" fill="#FFC21A" stroke-width="1.4"/></svg><span class="mono">X'mas 2026</span><span class="jp" lang="ja">クリスマス</span></div></div>
+  <p class="lead">A student-led charity project that gave Christmas gifts and financial support to young patients and their families at 5 hospitals in Hanoi.</p>
+  <div class="kf">
+    <div><span class="ki" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="2" y="6" width="20" height="12" rx="1"/><circle cx="12" cy="12" r="3"/><path d="M6 9.5v.01M18 14.5v.01"/></svg></span><b><small>VND</small>75M</b><span>raised from sponsors</span></div>
+    <div><span class="ki" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 21V8l8-4 8 4v13"/><path d="M12 9v6M9 12h6"/><path d="M2 21h20"/></svg></span><b>5</b><span>hospitals in Hanoi</span></div>
+    <div><span class="ki" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="8" width="18" height="4"/><path d="M5 12v9h14v-9"/><path d="M12 8v13"/><path d="M12 8c-2-4-6-4-6-1s4 1 6 1c2 0 6 2 6-1s-4-3-6 1"/></svg></span><b>60</b><span>gift packs at the National Children's Hospital</span></div>
+    <div><span class="ki" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="8" cy="7" r="3"/><circle cx="17" cy="9" r="2.5"/><path d="M2 20c0-3.5 2.7-6 6-6s6 2.5 6 6"/><path d="M14 20c0-2.5 1.3-4.5 3-4.5s3.5 2 3.5 4.5"/></svg></span><b>10</b><span>families given VND 1M each</span></div>
+  </div>
+  <div class="media slots">
+    <figure class="slot" data-label="Photo slot · Team with gift packs"><img src="images/slots/p1-photo-1.jpg" alt="The Christmas of Giving 2026 team with gift packs for young patients at a Hanoi hospital"></figure>
+    <figure class="slot" data-label="Photo slot · Packing the gifts"><img src="images/slots/p1-photo-2.jpg" alt="Volunteers packing Christmas gift packs"></figure>
+    <figure class="slot" data-label="Photo slot · Handover at the hospital"><img src="images/slots/p1-photo-3.jpg" alt="Handing over gifts at the hospital"></figure>
+    <figure class="slot" data-label="Photo slot · Second hospital visit"><img src="images/slots/p1-photo-4.jpg" alt="The team at another hospital"></figure>
+  </div>
+  <div class="cols">
+    <div class="blk"><h3>My role <small>VB-02.1</small></h3><p>Project President. I was responsible for the budget, the sponsors, the hospital proposal and the final report.</p></div>
+    <div class="blk"><h3><span class="pt"><span class="bang" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 2.5 22.5 21h-21z" fill="#FFC21A" stroke="#0E1222" stroke-width="2" stroke-linejoin="round"/><path d="M12 9v6" stroke="#0E1222" stroke-width="2.6" stroke-linecap="round"/><circle cx="12" cy="18" r="1.4" fill="#0E1222"/></svg></span>The problem</span> <small>VB-02.2</small></h3><p>Many children spend Christmas on a hospital ward, and some of their families struggle with hospital costs. We wanted to turn sponsors' money into help that reaches the right people, while following each hospital's rules.</p></div>
+    <div class="blk full"><h3>What I did <small>VB-02.3</small></h3>
+      <ol class="acts">
+        <li><b>Built the budget.</b> I planned the cost of every item. At the National Children's Hospital alone, that meant <strong>60 gift packs</strong> and <strong>10 envelopes</strong> of support money.</li>
+        <li><b>Changed the plan to help families more.</b> Our first plan was <strong>VND 100,000</strong> in lucky money for each child. That was too small to help any family with real hospital costs, so we changed it: one gift pack for each of 60 children, and <strong>VND 1,000,000</strong> for each of the <strong>10 families</strong> the hospital said needed help most.</li>
+        <li><b>Contacted sponsors.</b> I wrote a one-page introduction to the project and <strong>presented it to businesses myself</strong>.</li>
+        <li><b>Tracked the money.</b> Gifts in kind were recorded separately from cash so nothing was counted twice. Every payment was <strong>approved by an adult</strong> and <strong>kept with its receipt</strong>, and we <strong>only announced money after it was received</strong>.</li>
+        <li><b>Worked with the hospitals.</b> I helped write the formal proposal to the hospital's Social Work Department and <strong>changed the gift list to suit children on special diets</strong>.</li>
+        <li><b>Reported to sponsors.</b> After the handover, I sent each sponsor <strong>a report showing how their money was spent</strong>.</li>
+      </ol>
+    </div>
+    <div class="blk"><h3>My cash ledger <small>6 columns</small></h3>
+      <p style="font-size:15px">I recorded every transaction in one ledger. Money pledged and money actually received sat in separate columns, so our reports only counted cash in hand.</p>
+      <dl class="ledger">
+        <div><dt>Date</dt><dd>When the money moved</dd></div>
+        <div><dt>Counterparty</dt><dd>Who paid us, or who we paid</dd></div>
+        <div><dt>Description</dt><dd>Sponsorship, gift in kind or purchase</dd></div>
+        <div><dt>Pledged</dt><dd>Amount a sponsor promised</dd></div>
+        <div><dt>Received / paid</dt><dd>Amount that actually came in or went out</dd></div>
+        <div><dt>Supporting document</dt><dd>Bank statement or invoice</dd></div>
+      </dl>
+    </div>
+    <div class="blk"><h3>Results <small>VB-02.4</small></h3>
+      <ul class="res">
+        <li>VND 75 million in gifts and financial support for patients and families at 5 hospitals.</li>
+        <li><span class="todo">[number]</span> children received gifts and <span class="todo">[number]</span> families received financial support.</li>
+        <li>Every sponsor received a written report with receipts.</li>
+      </ul>
+    </div>
+    <div class="blk"><h3>Evidence <small>Tap to enlarge</small></h3>
+      <div class="ev">
+        <button type="button" data-big="images/evidence/christmas-hospital-proposal.jpg"><img src="images/evidence/christmas-hospital-proposal.jpg" alt="First page of the proposal sent to the National Children's Hospital" loading="lazy"><span>Hospital proposal</span></button>
+        <button type="button" data-big="images/evidence/christmas-internal-plan.jpg"><img src="images/evidence/christmas-internal-plan.jpg" alt="First page of the internal project plan with roles and budget" loading="lazy"><span>Internal plan and budget</span></button>
+      </div>
+    </div>
+    <div class="full learn"><span class="mono">What I learned</span><p><b class="lt">Splitting money equally is not always the fairest choice.</b>Our first plan gave each of 60 children <b>VND 100,000</b>: <b>VND 6 million</b> in total, but too little for any one family to use on hospital costs. Instead we gave <b>VND 1,000,000</b> to each of the <b>10 families</b> the hospital chose, ten times more for each family that received it. Now, before I split any budget, I ask what each share will actually change.</p><p hidden>The hardest decision was how to divide the money. Giving every child a small amount felt fair, but it did not change much for any family. Giving more to the families in greatest need helped more, and the hospital helped us choose them fairly. In finance, deciding where money goes matters as much as raising it.</p></div>
+  </div>
+  <p class="next"><b>Next step:</b> make Christmas of Giving a yearly project that future Vinschool students can run, with the same budget template and the same rules for recording money.</p>
+</article>
+
+<!-- STEP 3 -->
+<article class="step" id="step3" data-step="3" data-part="Power pack" data-what="Solar power">
+  <div class="sh"><div class="num">03</div><div>
+    <div class="mono">Step 03 · Part: Power pack <span class="jp" lang="ja">動力</span></div>
+    <h2>Solar power for a mountain school</h2>
+    <div class="meta">Volunteer · <span class="todo">[place, province]</span> · <span class="todo">[year]</span></div>
+  </div></div>
+  <p class="lead">A volunteer trip to install solar panels and classroom lighting at a school in a remote mountain area, and to donate a computer to its students.</p>
+  <div class="kf">
+    <div><b><span class="todo">[#]</span></b><span>solar panels installed</span></div>
+    <div><b><span class="todo">[#]</span></b><span>rooms with new lights</span></div>
+    <div><b>1</b><span>computer donated</span></div>
+  </div>
+  <div class="media mosaic">
+    <button class="pbtn" type="button" data-big="images/photos/p2-prep-wiring.jpg" data-cap="Preparing the wiring in Hanoi before the trip"><img src="images/photos/p2-prep-wiring.jpg" alt="Four student volunteers joining wires and connectors in a courtyard in Hanoi" loading="lazy"></button>
+    <button class="pbtn" type="button" data-big="images/photos/p2-wiring-at-school.jpg" data-cap="Wiring equipment outside the school. I'm on the left in the grey hoodie."><img src="images/photos/p2-wiring-at-school.jpg" alt="Bao, in a grey hoodie, wiring equipment with another volunteer outside the school" loading="lazy"></button>
+    <button class="pbtn" type="button" data-big="images/photos/p2-roof-mountains.jpg" data-cap="A solar panel on the school roof, with the mountains behind"><img src="images/photos/p2-roof-mountains.jpg" alt="A solar panel being fixed on the red roof of the school, with mountains behind" loading="lazy"></button>
+  </div>
+  <div class="cols">
+    <div class="blk"><h3>My role <small>VB-03.1</small></h3><p>Volunteer on the installation team.</p></div>
+    <div class="blk"><h3><span class="pt"><span class="bang" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 2.5 22.5 21h-21z" fill="#FFC21A" stroke="#0E1222" stroke-width="2" stroke-linejoin="round"/><path d="M12 9v6" stroke="#0E1222" stroke-width="2.6" stroke-linecap="round"/><circle cx="12" cy="18" r="1.4" fill="#0E1222"/></svg></span>The problem</span> <small>VB-03.2</small></h3><p>The school did not have reliable electricity for its classrooms, so lessons depended on daylight, and the students had no computer to learn on.</p></div>
+    <div class="blk full"><h3>What I did <small>VB-03.3</small></h3>
+      <ol class="acts">
+        <li><b>Prepared the wiring in Hanoi.</b> I measured and cut the cable, stripped the ends and joined the connectors before the trip.</li>
+        <li><b>Installed the solar panels.</b> I worked with the team to carry, mount and connect the panels on the school roof.</li>
+        <li><b>Connected the lights.</b> I ran the cable to the light switches in the classrooms.</li>
+        <li><b>Checked every connection.</b> Nobody would be there to fix problems after we left, so every connection had to work the first time.</li>
+        <li><b>Set up the donated computer</b> so the students had one to study on.</li>
+      </ol>
+    </div>
+    <div class="blk full"><h3>Photos from the trip <small>Scroll sideways · tap to enlarge</small></h3>
+      <div class="strip">
+        <figure><video src="images/photos/p2-roof-install.mp4" poster="images/photos/p2-roof-install-poster.jpg" controls muted playsinline preload="none" aria-label="Video of the team installing a solar panel on the roof"></video><figcaption>Video: installing a panel on the roof</figcaption></figure>
+        <figure><button class="pbtn" type="button" data-big="images/photos/p2-roof-ladder.jpg" data-cap="Passing a solar panel up the ladder"><img src="images/photos/p2-roof-ladder.jpg" alt="A solar panel being passed up a ladder to the school roof" loading="lazy"></button><figcaption>Passing a panel up to the roof</figcaption></figure>
+        <figure><button class="pbtn" type="button" data-big="images/photos/p2-carry-panel.jpg" data-cap="Carrying a panel to the van in Hanoi"><img src="images/photos/p2-carry-panel.jpg" alt="Student volunteers carrying a boxed solar panel through an alley in Hanoi" loading="lazy"></button><figcaption>Carrying a panel before the trip</figcaption></figure>
+        <figure><button class="pbtn" type="button" data-big="images/photos/p2-prep-group.jpg" data-cap="Wiring preparation in Hanoi"><img src="images/photos/p2-prep-group.jpg" alt="Student volunteers preparing electrical wiring together in Hanoi" loading="lazy"></button><figcaption>Wiring preparation in Hanoi</figcaption></figure>
+        <figure><button class="pbtn" type="button" data-big="images/photos/p2-prep-tools.jpg" data-cap="The toolbox we used"><img src="images/photos/p2-prep-tools.jpg" alt="A toolbox full of pliers, wire strippers and cutters" loading="lazy"></button><figcaption>The toolbox we used</figcaption></figure>
+        <figure><button class="pbtn" type="button" data-big="images/photos/p2-classroom-light.jpg" data-cap="A new light in the classroom"><img src="images/photos/p2-classroom-light.jpg" alt="A new light tube on the classroom wall above two students using the donated computer" loading="lazy"></button><figcaption>A new classroom light</figcaption></figure>
+        <figure><button class="pbtn" type="button" data-big="images/photos/p2-laptop-printer.jpg" data-cap="Setting up the donated computer and a printer"><img src="images/photos/p2-laptop-printer.jpg" alt="Setting up the donated computer and a printer at the school" loading="lazy"></button><figcaption>Setting up the computer</figcaption></figure>
+        <figure><button class="pbtn" type="button" data-big="images/photos/p2-hero.jpg" data-cap="The school on the day of the installation"><img src="images/photos/p2-hero.jpg" alt="The small mountain school in the fog on the day of the installation" loading="lazy"></button><figcaption>The school on installation day</figcaption></figure>
+        <figure><button class="pbtn" type="button" data-big="images/photos/p2-team-school.jpg" data-cap="Our team with the school's teachers"><img src="images/photos/p2-team-school.jpg" alt="The volunteer team and local teachers in front of the school" loading="lazy"></button><figcaption>The team and the teachers</figcaption></figure>
+      </div>
+    </div>
+    <div class="blk"><h3>Results <small>VB-03.4</small></h3>
+      <ul class="res">
+        <li>Lights in the classrooms and the teachers' rooms, powered by the sun.</li>
+        <li>One computer for the students.</li>
+      </ul>
+    </div>
+    <div class="learn"><span class="mono">What I learned</span><p><b class="lt">Work that nobody can fix later has to be right the first time.</b>I was a volunteer here, not the leader. No one would come back to repair a loose connection at a school this far away, so I <b>checked every connection I made before we left</b>. I now check a budget the same way: <b>every line before it goes to a sponsor</b>, not after.</p><p hidden>I was not the leader on this trip. I followed the instructions of the adults who knew the system, checked my own work carefully and did my part well, because the school would use it every day after we left.</p></div>
+  </div>
+  <p class="next"><b>Next step:</b> join more trips like this, and help raise money so more schools in remote areas have reliable electricity for lessons.</p>
+</article>
+
+<!-- STEP 4 -->
+<article class="step" id="step4" data-step="4" data-part="Armour" data-what="BIDV internships">
+  <div class="sh"><div class="num">04</div><div>
+    <div class="mono">Step 04 · Part: Armour <span class="jp" lang="ja">装甲</span></div>
+    <h2>Two internships at BIDV Private Banking</h2>
+    <div class="meta">Intern · June to August, 2025 and 2026 · 194 Tran Quang Khai, Hanoi</div>
+  </div></div>
+  <p class="lead">Two summer internships at BIDV's Private Banking Centre, which serves the bank's highest-value individual clients. My goal was to understand how a bank serves the clients who expect the most from it, and what that asks of the people who work there.</p>
+  <div class="kf">
+    <div><b>2</b><span>summers</span></div>
+    <div><b>6</b><span>months in total</span></div>
+    <div><b>3</b><span>departments studied</span></div>
+    <div><b>11</b><span>job roles documented</span></div>
+  </div>
+  <div class="two media">
+    <div><h4>Summer 2025: how the centre works</h4><ul>
+      <li>Learned how the centre is organised and what each team is responsible for.</li>
+      <li>Watched how clients are welcomed, guided and looked after, within what staff allowed an intern to see.</li>
+      <li>Learned the rules on professional behaviour, ethics, confidentiality and compliance in a bank.</li></ul></div>
+    <div><h4>Summer 2026: how the teams serve clients</h4><ul>
+      <li>Studied how premium clients are served, from the first meeting to follow-up care.</li>
+      <li>Watched how relationship managers, assistants, tellers and credit staff pass work to each other.</li>
+      <li>Kept a daily notebook describing all 11 roles, from the teller's cash count to the wealth manager's client meetings.</li></ul></div>
+  </div>
+  <div class="cols">
+    <div class="blk full org"><h3>The centre's structure, from my notes <small>Tap a role</small></h3>
+      <div class="topbox">Board of Directors · 1 Director, 2 Deputy Directors</div>
+      <div class="depts" id="depts"></div>
+      <div class="note" id="note" aria-live="polite">Tap a role to read my note on it.</div>
+    </div>
+    <div class="blk full story"><h3>How I earned the team's trust <small>VB-04.0</small></h3>
+      <p>At first, I worried that a high school student would <b>not fit in</b> at a private banking centre. When I made mistakes, I did not hide them: I <b>asked the staff what I had done wrong and fixed it</b>. By the end, the team <b>trusted me and gave me more of their work</b>.</p>
+    </div>
+    <div class="blk full"><h3>Results <small>VB-04.1</small></h3>
+      <ul class="res">
+        <li>I can describe how a private banking centre is organised and what each of its 11 roles does.</li>
+        <li>I saw that client trust depends on confidentiality, and on teams working closely so no client request is missed.</li>
+      </ul>
+    </div>
+    <div class="full learn"><span class="mono">What I learned</span><p><b class="lt">A bank earns trust through daily checks, not only through sales.</b><b>6 of the 11 roles</b> I documented sit outside the client team. A teller <b>balances the cash at the end of every day</b>. A controller <b>checks every transaction</b> before approving it. Relationship managers <b>record every client meeting</b> in the CRM. These checks are why a client can hand the bank their money and their private information.</p><p hidden>Before the internship, I thought banking was mainly about <b>selling financial products</b>. I learned that it depends just as much on <b>trust, confidentiality and teamwork</b>.</p></div>
+    <div class="blk full"><h3>Also: economics at Hanoi Open University <small>2025–26</small></h3>
+      <p>I completed the economics shadowing programme at the Faculty of Economics, Hanoi Open University.</p>
+    </div>
+    <div class="blk full"><h3>Evidence <small>Tap to enlarge</small></h3>
+      <div class="ev">
+        <button type="button" data-big="images/evidence/bidv-letter-2025.jpg"><img src="images/evidence/bidv-letter-2025.jpg" alt="BIDV internship confirmation letter, summer 2025" loading="lazy"><span>BIDV letter, 2025</span></button>
+        <button type="button" data-big="images/evidence/bidv-letter-2026.jpg"><img src="images/evidence/bidv-letter-2026.jpg" alt="BIDV internship confirmation letter, summer 2026" loading="lazy"><span>BIDV letter, 2026</span></button>
+        <button type="button" data-big="images/evidence/bidv-notebook-page.jpg"><img src="images/evidence/bidv-notebook-page.jpg" alt="A page of Bao's internship notebook describing the centre's structure" loading="lazy"><span>My internship notebook</span></button>
+        <button type="button" data-big="images/evidence/hanoi-open-university-certificate.jpg"><img src="images/evidence/hanoi-open-university-certificate.jpg" alt="Certificate for the economics shadowing programme at Hanoi Open University" loading="lazy"><span>Hanoi Open University certificate</span></button>
+      </div>
+    </div>
+  </div>
+  <p class="next"><b>Next step:</b> study finance at university, then return to banking with the knowledge to advise clients myself.</p>
+</article>
+
+<!-- STEP 5 -->
+<article class="step" id="step5" data-step="5" data-part="Head unit" data-what="Research">
+  <div class="sh"><div class="num">05</div><div>
+    <div class="mono">Step 05 · Part: Head unit <span class="jp" lang="ja">頭部</span></div>
+    <h2>Research on financial advice and saving</h2>
+    <div class="meta">Author · Nov 2026 · Paper: <i>When Financial Advice Goes Viral: Social Media Exposure, Source Verification, and Saving Behavior</i></div>
+  </div></div>
+  <p class="lead">A research paper on whether students who check the source of financial advice on social media also have better saving habits.</p>
+  <div class="kf">
+    <div><b>4</b><span>survey scales</span></div>
+    <div><b>16</b><span>survey questions</span></div>
+    <div><b>5</b><span>financial knowledge questions</span></div>
+    <div><b>1</b><span>regression model</span></div>
+  </div>
+  <div class="media">
+    <div class="blk"><h3>The model <small>VB-05.1</small></h3>
+      <div class="mth"><span>Method: OLS regression</span><span>Robust (HC3) standard errors</span></div>
+      <div class="model" role="img" aria-label="Research model: exposure, source verification, self-control and financial knowledge each linked to saving behaviour, with controls for study year, budget, major and part-time work">
+        <div class="ins">
+          <div class="box"><span class="mk">Measure 01</span>Exposure<small>How much financial content students see on social media</small><em>4 questions · scale 1–5</em></div>
+          <div class="box"><span class="mk">Measure 02</span>Source verification<small>Whether they check the original source, official information and sponsorship</small><em>4 questions · scale 1–5</em></div>
+          <div class="box"><span class="mk">Measure 03</span>Self-control<small>How well they control impulses</small><em>4 questions · scale 1–5</em></div>
+          <div class="box"><span class="mk">Measure 04</span>Financial knowledge<small>Interest, inflation, diversification, loan costs, compound interest</small><em>5-question test</em></div>
+        </div>
+        <svg viewBox="0 0 60 200" preserveAspectRatio="none" aria-hidden="true"><path d="M0 25 L50 100 M0 75 L50 100 M0 125 L50 100 M0 175 L50 100" stroke="#0E1222" stroke-width="1.5" fill="none"/><path d="M44 94 L52 100 L44 106" fill="#0E1222"/></svg>
+        <div class="out"><span class="mk">Outcome</span><br>Saving behaviour<small>What the four measures are tested against</small><em>4 questions · scale 1–5</em></div>
+      </div>
+      <div class="ctrl"><b>Controls</b><span>Study year</span><span>Budget</span><span>Major</span><span>Part-time work</span></div>
+    </div>
+  </div>
+  <div class="cols">
+    <div class="blk"><h3>Research question <small>VB-05.2</small></h3><p>Is seeing more financial content on social media linked to saving more, once we also measure how carefully students check that content?</p></div>
+    <div class="blk"><h3>My role <small>VB-05.3</small></h3><p>Author.</p></div>
+    <div class="blk full"><h3>What I did <small>VB-05.4</small></h3>
+      <ol class="acts">
+        <li><b>Measured two habits separately.</b> I wanted to measure not only how much financial content students see, but also <strong>whether they check it</strong>: the original source, official information, and whether a post is sponsored.</li>
+        <li><b>Built the survey.</b> <strong>Four scales of 4 questions each</strong>, answered from <strong>1 to 5</strong>: exposure, source verification, self-control and saving behaviour. Plus a <strong>5-question test</strong> on interest, inflation, diversification, loan costs and compound interest.</li>
+        <li><b>Set up the analysis.</b> An <strong>OLS regression</strong> of saving behaviour on <strong>all four measures</strong>, with controls and <strong>robust (HC3) standard errors</strong>.</li>
+        <li><b>Wrote the paper</b> in <strong>APA 7</strong> style.</li>
+      </ol>
+    </div>
+    <div class="blk"><h3>Evidence <small>Tap to enlarge</small></h3>
+      <div class="ev">
+        <button type="button" data-big="images/evidence/research-title-page.jpg"><img src="images/evidence/research-title-page.jpg" alt="Title page of the research paper" loading="lazy"><span>Title page</span></button>
+        <button type="button" data-big="images/evidence/research-questionnaire.jpg"><img src="images/evidence/research-questionnaire.jpg" alt="First page of the questionnaire" loading="lazy"><span>Questionnaire</span></button>
+      </div>
+    </div>
+    <div class="learn"><span class="mono">What I learned</span><p><b class="lt">Seeing advice and checking it are two different habits.</b>If I had only asked how much financial content students see, a student who reads many posts and checks none would score the same as one who checks every source. So I wrote <b>4 separate questions on source verification</b> and put both measures in <b>the same regression</b>, so each one's link to saving is measured with the other held constant.</p><p hidden>Deciding what to measure took longer than the maths. Seeing financial advice and checking whether it is reliable are two different habits, so good research has to measure them separately.</p></div>
+  </div>
+  <p class="next"><b>Next step:</b> collect responses from students at more universities, and use the results to suggest how schools can teach students to check financial advice before acting on it.</p>
+</article>
+
+    </div>
+  </div>
+</section>
+
+<div class="complete" id="complete">
+  <div class="wrap"><span class="mono">VB-09 · 5 / 5 parts</span><b>Build complete</b><span style="color:#C9D0DC">Thank you for reading. Below: my journey, life outside class, and why I'm applying to VinUni.</span></div>
+</div>
+
+<section class="sec" id="journey">
+  <div class="wrap">
+    <div class="label mono"><span>Journey</span><span class="code">VB-06</span></div>
+    <h2 class="big">My journey so far</h2>
+    <ol class="tl">
+      <li><figure class="slot th" data-label="Photo slot · Me in Japan"><img src="images/slots/journey-japan.jpg" alt="Bao as a child in Japan"></figure><time>Childhood</time><p>Lived in Japan for 4 years and learned Japanese.</p></li>
+      <li><figure class="slot th" data-label="Photo slot · First year at Vinschool"><img src="images/slots/journey-vinschool.jpg" alt="Bao at Vinschool The Harmony"></figure><time>Back in Hanoi</time><p>Joined Vinschool The Harmony.</p></li>
+      <li><button type="button" class="th" data-big="images/evidence/jlpt-n3-certificate.jpg" data-cap="JLPT N3 certificate"><img src="images/evidence/jlpt-n3-certificate.jpg" alt="JLPT N3 certificate" loading="lazy"></button><time>Dec 2023</time><p>Passed JLPT N3 in Japanese.</p></li>
+      <li><button type="button" class="th" data-big="images/evidence/award-academic-excellence-g10.jpg" data-cap="Academic Excellence Award, Grade 10"><img src="images/evidence/award-academic-excellence-g10.jpg" alt="Academic Excellence Award certificate, Grade 10" loading="lazy"></button><time>May 2025</time><p>Academic Excellence and Outstanding Effort awards, Grade 10.</p></li>
+      <li><button type="button" class="th" data-big="images/evidence/bidv-letter-2025.jpg" data-cap="BIDV internship letter, 2025"><img src="images/evidence/bidv-letter-2025.jpg" alt="BIDV internship confirmation letter, summer 2025" loading="lazy"></button><time>Summer 2025</time><p>First internship at BIDV Private Banking.</p></li>
+      <li><button type="button" class="th" data-big="images/evidence/hanoi-open-university-certificate.jpg" data-cap="Hanoi Open University certificate"><img src="images/evidence/hanoi-open-university-certificate.jpg" alt="Certificate for the economics shadowing programme at Hanoi Open University" loading="lazy"></button><time>2025–26</time><p>Economics shadowing programme at Hanoi Open University.</p></li>
+      <li><button type="button" class="th" data-big="images/evidence/award-academic-excellence-g11.jpg" data-cap="Academic Excellence Award, Grade 11"><img src="images/evidence/award-academic-excellence-g11.jpg" alt="Academic Excellence Award certificate, Grade 11" loading="lazy"></button><time>May 2026</time><p>Academic Excellence Award, Grade 11.</p></li>
+      <li><button type="button" class="th" data-big="images/evidence/bidv-notebook-page.jpg" data-cap="My internship notebook, 2026"><img src="images/evidence/bidv-notebook-page.jpg" alt="A page of Bao's internship notebook" loading="lazy"></button><time>Summer 2026</time><p>Second internship at BIDV Private Banking.</p></li>
+      <li><span class="th ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 4h16v12H10l-5 4v-4H4z"/><path d="M8 8.5h8M8 12h5"/></svg></span><time><span class="todo">[date]</span></time><p>IELTS <span class="todo">[score]</span>, Listening <span class="todo">[score]</span>.</p></li>
+      <li><button type="button" class="th" data-big="images/evidence/research-title-page.jpg" data-cap="Title page of my research paper"><img src="images/evidence/research-title-page.jpg" alt="Title page of the research paper" loading="lazy"></button><time>Nov 2026</time><p>Wrote my first research paper, on financial advice and saving habits.</p></li>
+      <li><button type="button" class="th" data-big="images/evidence/christmas-hospital-proposal.jpg" data-cap="Proposal to the National Children's Hospital"><img src="images/evidence/christmas-hospital-proposal.jpg" alt="First page of the proposal sent to the National Children's Hospital" loading="lazy"></button><time>Nov–Dec 2026</time><p>Project President, Christmas of Giving: VND 75 million, 5 hospitals.</p></li>
+      <li class="nx"><span class="th ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M2 9l10-5 10 5-10 5z"/><path d="M6 11v5c3 2 9 2 12 0v-5"/><path d="M22 9v5"/></svg></span><time>Next</time><p>VinUni, College of Business and Management.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="sec" id="outside" style="padding-top:0">
+  <div class="wrap">
+    <div class="label mono"><span>Outside the classroom</span><span class="code">VB-07</span></div>
+    <h2 class="big">Who I am outside class</h2>
+    <div class="oc">
+      <article><figure class="slot" data-label="Photo slot · Helping a classmate"><img src="images/slots/hobby-maths.jpg" alt="Bao explaining a maths problem to a classmate"></figure><div class="tx"><h3>Helping classmates with maths</h3><p>When a classmate is stuck on a maths problem, I explain it step by step instead of giving the answer, so they can solve the next one on their own.</p><p class="shows"><b>What it says about me</b>I am patient, and I like making hard things simple. It taught me that a good explanation is one the other person can use without me. At BIDV, I saw relationship managers do the same for their clients.</p></div></article>
+      <article><figure class="slot" data-label="Photo slot · A kit I built"><img src="images/slots/hobby-modelkit.jpg" alt="A Gunpla model kit built by Bao"></figure><div class="tx"><h3>Building model kits</h3><p>I build Gunpla model kits. In the stories behind them, the robots are built to protect people. I like that idea, and it is why this site is designed like a kit manual.</p><p class="shows"><b>What it says about me</b>I am patient and careful with details. A kit only turns out well if I follow every step in order and check each part before I move on, because one skipped step shows in the finished model. Finance works the same way: a budget or a report is only right if every number has been checked. That is how I kept the Christmas of Giving ledger, one payment and one receipt at a time.</p></div></article>
+      <article><figure class="slot" data-label="Photo slot · Football"><img src="images/slots/hobby-football.jpg" alt="Bao playing football with friends"></figure><div class="tx"><h3>Football</h3><p>I play football with friends in my free time <span class="todo">[how often, which team]</span>.</p><p class="shows"><b>What it says about me</b>I work well in a team. Football taught me that everyone has a job, and the team only wins when each person does theirs. That is how Ha Lam and I split the work on Christmas of Giving.</p></div></article>
+    </div>
+  </div>
+</section>
+
+<section class="sec why" id="why">
+  <div class="wrap in">
+    <div>
+      <div class="label mono"><span>Why VinUni</span><span class="code">VB-08</span></div>
+      <h2 class="big" style="margin-bottom:0">Why I'm applying to VinUni</h2>
+      <div class="pic"><figure class="slot" data-label="Photo slot · VinUni campus"><img src="images/slots/vinuni-campus.jpg" alt="The VinUniversity campus in Hanoi"></figure><div class="vlove" id="vlove" aria-hidden="true"></div></div>
+    </div>
+    <div>
+      <p>At BIDV, I watched relationship managers explain clients' money to them in clear, simple words. I want to do that job one day, with real expertise. Christmas of Giving taught me the other half: when sponsors give you VND 75 million, you owe them a clear record of every đồng.</p>
+      <p>I'm applying for VinUni's Bachelor of Business Administration with a Finance concentration. The programme trains students to give professional recommendations on financial strategy and portfolio management, and it also covers marketing, operations and business analytics, so I can understand the companies and clients behind the numbers. The College of Business and Management was developed with Cornell's SC Johnson College of Business, and all classes are taught in English, so I can study finance to an international standard in Hanoi.</p>
+      <div class="plan"><h3>What I want to do at VinUni</h3><ul>
+        <li><span class="tg">Course</span><b>Portfolio Management<span>FINA4040</span></b><small>How to build and manage a client's investments, the main job of a wealth manager.</small></li>
+        <li><span class="tg">Course</span><b>Financial Analysis<span>FINA4050</span></b><small>Reading a company's financial statements, so I can explain to a client what they actually own.</small></li>
+        <li><span class="tg">Club</span><b>VinUni Finance Society</b><small>Weekly training led by VinUni lecturers and CFA charterholders, and a shared stock account for practising investment. I want to join in my first year.</small></li>
+      </ul></div>
+      <p class="goal">My goal is a career in private banking and wealth management, giving people financial advice they can understand, check and trust.</p>
+      
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap"><span>Nguyen Vinh Bao (<span lang="vi">Nguyễn Vĩnh Bảo</span>) · Hanoi · <span class="todo">[contact email]</span></span><span>Site design inspired by the model kits I build. VB-09 is my own original design.</span></div>
+</footer>
+
+<div class="badge" id="badge" aria-hidden="true"><div id="badgebot"></div><div class="bc"><b id="bcnt">0/5</b>parts<br>attached</div></div>
+
+<div id="lb" role="dialog" aria-modal="true" aria-label="Enlarged image"><div><img id="lbimg" alt=""><p id="lbcap"></p></div><button type="button" id="lbx" aria-label="Close">✕</button></div>
+
+<script>
+/* empty photo slots */
+document.querySelectorAll('.slot').forEach(s=>{
+  const img=s.querySelector('img');
+  const mark=()=>{s.classList.add('empty');if(!s.querySelector('.ph')){const p=document.createElement('span');p.className='ph';p.textContent=s.dataset.label||'Photo slot';s.appendChild(p);}};
+  if(!img){mark();return}
+  if(img.complete&&img.naturalWidth===0)mark();
+  img.addEventListener('error',mark);
+});
+
+/* count-up and gauges */
+const io1=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;const f=e.target;f.classList.add('seen');const b=f.querySelector('[data-count]');if(b&&!b.dataset.done){b.dataset.done=1;const n=+b.dataset.count,pre=b.dataset.pre||'',suf=b.dataset.suf||'';const t0=performance.now();const tick=t=>{const k=Math.min(1,(t-t0)/900);b.textContent=pre+Math.round(n*(1-Math.pow(1-k,3)))+suf;if(k<1)requestAnimationFrame(tick)};requestAnimationFrame(tick)}io1.unobserve(f)}),{threshold:.6});
+document.querySelectorAll('.fig').forEach(f=>io1.observe(f));
+
+/* robot build */
+const svg=document.querySelector('#robot svg');
+const badgeBot=document.getElementById('badgebot');
+const clone=svg.cloneNode(true);clone.removeAttribute('aria-label');clone.setAttribute('aria-hidden','true');badgeBot.appendChild(clone);
+const steps=[...document.querySelectorAll('.step')];
+const plist=[...document.querySelectorAll('#plist li')];
+const segs=[...document.querySelectorAll('#segs i')];
+const callout=document.getElementById('callout');
+const badge=document.getElementById('badge');
+let cur=-1;
+function setStep(n){
+  if(n===cur)return;cur=n;
+  [svg,clone].forEach(s=>{s.querySelectorAll('.part').forEach(p=>p.classList.toggle('on',+p.dataset.step<=n));s.classList.toggle('done',n>=5)});
+  plist.forEach(li=>{const k=+li.dataset.n;li.classList.toggle('on',k<=n);li.classList.toggle('cur',k===n)});
+  segs.forEach((s,i)=>s.classList.toggle('on',i<n));
+  document.getElementById('cnt').textContent=n+' / 5';
+  document.getElementById('bcnt').textContent=n+'/5';
+  if(n>0){const st=steps[n-1];callout.innerHTML='Part 0'+n+' · '+st.dataset.part+' <em>→ '+st.dataset.what+'</em>';callout.classList.add('show')}else callout.classList.remove('show');
+}
+function onScroll(){
+  const y=innerHeight*0.55;let n=0;
+  steps.forEach((s,i)=>{if(s.getBoundingClientRect().top<y)n=i+1});
+  setStep(n);
+  const b=document.getElementById('build').getBoundingClientRect();
+  badge.classList.toggle('show',b.top<innerHeight*0.5&&b.bottom>innerHeight*0.6);
+}
+addEventListener('scroll',onScroll,{passive:true});addEventListener('resize',onScroll);onScroll();
+
+/* org chart */
+const roles=[
+ ['Client Management',[
+  ['Head of Client Management','Runs the department, trains the team, sets the business plan and builds outside relationships.'],
+  ['Deputy Head of Client Management','Holds team huddles, books client meetings, looks after existing clients and finds new ones. Updates the CRM daily.'],
+  ['Wealth Management Director','Advises clients on their assets, presents products and records every meeting in the CRM.'],
+  ['Relationship Manager','Advises clients on deposits, loans, cards and currency, plus asset allocation, investment and tax. Keeps in touch on holidays and birthdays.'],
+  ['Head of Client Management (second unit)','Manages a second client team, its business plan and its market research.']]],
+ ['Operations',[
+  ['Deputy Head of Operations','Controls client transactions and credit administration: deposits, withdrawals, loans, transfers, cards and tax payments.'],
+  ['Teller','Receives and pays out cash, enters client requests in the system and sends them for approval. Balances the cash at the end of the day.'],
+  ['Controller','Checks every transaction is valid, then approves or rejects it.'],
+  ['Credit Administration','Handles loan payouts and repayments.'],
+  ['HR, Admin and IT','Hiring, staff planning, access rights in the bank\'s systems and IT support.']]],
+ ['Private Banker Assistant team',[
+  ['Private Banker Assistant Team Lead','Prepares credit and card files, runs loan payout steps and arranges client services such as transfers, authorisations, golf bookings and airport fast track.']]]
+];
+const depts=document.getElementById('depts'),note=document.getElementById('note');
+depts.innerHTML=roles.map(([d,rs])=>`<div><h4>${d}<span>${rs.length}</span></h4>${rs.map(([t,n])=>`<button type="button" class="role" aria-pressed="false" data-n="${n.replace(/"/g,'&quot;')}">${t}</button>`).join('')}</div>`).join('');
+depts.addEventListener('click',e=>{const b=e.target.closest('.role');if(!b)return;depts.querySelectorAll('.role').forEach(x=>x.setAttribute('aria-pressed',x===b));note.innerHTML='<b>'+b.textContent+':</b> '+b.dataset.n;});
+
+/* extra robot drawings */
+const freshBot=()=>{const c=svg.cloneNode(true);c.removeAttribute('aria-label');c.removeAttribute('role');c.setAttribute('aria-hidden','true');c.classList.remove('done');c.querySelectorAll('.part').forEach(p=>p.classList.remove('on'));return c};
+const gb=freshBot();gb.querySelectorAll('.part').forEach(p=>p.classList.add('on'));document.getElementById('gbot').appendChild(gb);
+const pcIO=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;const n=+e.target.dataset.n;e.target.querySelectorAll('.part').forEach(p=>{const k=+p.dataset.step;if(k<=n)setTimeout(()=>p.classList.add('on'),k*140)});pcIO.unobserve(e.target)}),{threshold:.4});
+steps.forEach((st,i)=>{const n=i+1,pc=document.createElement('div');pc.className='pc';pc.dataset.n=n;pc.setAttribute('aria-hidden','true');const c=freshBot();c.querySelectorAll('.part').forEach(p=>{if(+p.dataset.step===n)p.classList.add('new')});pc.appendChild(c);pc.insertAdjacentHTML('beforeend','<div><span class="mono">Part 0'+n+' of 5 · '+st.dataset.what+'</span><b>'+st.dataset.part+' attached</b><div class="segs">'+[1,2,3,4,5].map(k=>'<i'+(k<=n?' class="on"':'')+'></i>').join('')+'</div></div>');st.querySelector('.sh').after(pc);pcIO.observe(pc)});
+
+/* robot cheering beside each lesson */
+document.querySelectorAll('.learn').forEach((l,i)=>{
+  const c=freshBot();c.querySelectorAll('.part').forEach(p=>p.classList.add('on'));
+  const sh=c.querySelector('.solid .part[data-step="2"]');if(sh)sh.remove();
+  ['rect.n[x="219"][y="212"]','circle.n2[cx="230"][cy="262"]','line[x1="240"][y1="260"]','line[x1="239"][y1="267"]','rect.w[x="216"][y="226"]','rect.ws[x="216"][y="242"]'].forEach(s=>c.querySelectorAll('.solid '+s).forEach(e=>e.remove()));
+  const hand=i%2?'<rect class="n" x="225" y="106" width="10" height="28" rx="5"/><rect class="n2" x="217" y="128" width="27" height="24" rx="7"/><line class="pl" x1="221" y1="137" x2="240" y2="137"/><line class="pl" x1="221" y1="144" x2="240" y2="144"/>':'<rect class="n" x="219" y="100" width="9" height="34" rx="4.5" transform="rotate(-14 223 134)"/><rect class="n" x="232" y="100" width="9" height="34" rx="4.5" transform="rotate(14 236 134)"/><circle class="n2" cx="230" cy="140" r="13"/>';
+  const arm=document.createElementNS('http://www.w3.org/2000/svg','g');
+  arm.setAttribute('transform','rotate(60 230 200)');
+  arm.innerHTML='<rect class="n" x="219" y="150" width="22" height="52" rx="8"/><rect class="w" x="216" y="156" width="28" height="22" rx="6"/><g transform="rotate(-60 230 140)">'+hand+'</g>';
+  c.querySelector('.solid').prepend(arm);
+  const w=document.createElement('div');w.className='lbot';w.setAttribute('aria-hidden','true');w.appendChild(c);l.appendChild(w);
+});
+
+/* robot holding a sign in Why VinUni */
+(()=>{const c=freshBot();c.querySelectorAll('.part').forEach(p=>p.classList.add('on'));const sh=c.querySelector('.solid .part[data-step="2"]');if(sh)sh.remove();
+  const g=document.createElementNS('http://www.w3.org/2000/svg','g');
+  g.innerHTML='<rect x="58" y="176" width="244" height="94" rx="6" fill="#fff" stroke="#0E1222" stroke-width="3.5"/><rect x="58" y="176" width="244" height="16" fill="#FFC21A" stroke="#0E1222" stroke-width="3.5"/><text x="180" y="249" text-anchor="middle" style="font:900 32px/1 Archivo,Arial,sans-serif;fill:#0E1222">I <tspan style="fill:#BC002D">♥</tspan> VINUNI</text><circle class="n2" cx="62" cy="226" r="14"/><circle class="n2" cx="298" cy="226" r="14"/>';
+  c.querySelector('.solid').appendChild(g);document.getElementById('vlove').appendChild(c)})();
+
+/* reveal on scroll */
+const rvIO=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');rvIO.unobserve(e.target)}}),{threshold:.05});
+document.querySelectorAll('.gcard,.kf,.blk,.learn,.two>div,.mosaic,.slots,.tl li,.oc article,.pc').forEach(el=>{el.classList.add('rv');el.style.transitionDelay=(([].indexOf.call(el.parentNode.children,el))%5)*70+'ms';rvIO.observe(el)});
+
+/* lightbox */
+const lb=document.getElementById('lb'),lbimg=document.getElementById('lbimg'),lbcap=document.getElementById('lbcap');
+document.addEventListener('click',e=>{const b=e.target.closest('[data-big]');if(!b)return;const im=b.querySelector('img');lbimg.src=b.dataset.big;lbimg.alt=im?im.alt:'';lbcap.textContent=b.dataset.cap||(b.querySelector('span')?b.querySelector('span').textContent:'');lb.classList.add('open');document.getElementById('lbx').focus()});
+const closeLb=()=>lb.classList.remove('open');
+document.getElementById('lbx').onclick=closeLb;lb.onclick=e=>{if(e.target===lb)closeLb()};addEventListener('keydown',e=>{if(e.key==='Escape')closeLb()});
+</script>
+</body>
+</html>
